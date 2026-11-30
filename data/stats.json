@@ -1,798 +1,798 @@
 {
-  "through": "2026-11-22",
+  "through": "2026-11-29",
   "ranges": [
     {
       "id": "4w",
       "label": "4 Weeks",
-      "from": "2026-10-26",
-      "to": "2026-11-22",
-      "plays": 574,
-      "previousPlays": 557,
+      "from": "2026-11-02",
+      "to": "2026-11-29",
+      "plays": 545,
+      "previousPlays": 601,
       "artists": [
         {
           "rank": 1,
-          "name": "Prince",
-          "plays": 92,
-          "was": 1,
-          "image": "https://i.scdn.co/image/ab67616100005174adf109a73dae96653131b023"
-        },
-        {
-          "rank": 2,
           "name": "Earth, Wind & Fire",
-          "plays": 66,
+          "plays": 74,
           "was": 2,
           "image": "https://i.scdn.co/image/ab676161000051749722e16a886767adf1178f92"
         },
         {
-          "rank": 3,
-          "name": "Michael Jackson",
-          "plays": 48,
-          "was": 10,
-          "image": "https://i.scdn.co/image/ab67616100005174997cc9a4aec335d46c9481fd"
-        },
-        {
-          "rank": 4,
+          "rank": 2,
           "name": "Lil Wayne",
-          "plays": 47,
+          "plays": 48,
           "was": 4,
           "image": "https://i.scdn.co/image/ab67616100005174998010cd1075921b5faf16b2"
         },
         {
+          "rank": 3,
+          "name": "Prince",
+          "plays": 41,
+          "was": 1,
+          "image": "https://i.scdn.co/image/ab67616100005174adf109a73dae96653131b023"
+        },
+        {
+          "rank": 4,
+          "name": "Doc Gynéco",
+          "plays": 37,
+          "new": true,
+          "image": "https://i.scdn.co/image/ab67616100005174b014833535144c20f64ae1ed"
+        },
+        {
           "rank": 5,
-          "name": "Young Thug",
-          "plays": 31,
+          "name": "Michael Jackson",
+          "plays": 30,
           "was": 3,
-          "image": "https://i.scdn.co/image/ab676161000051749f2fb33940aac624dc5d100d"
+          "image": "https://i.scdn.co/image/ab67616100005174997cc9a4aec335d46c9481fd"
         },
         {
           "rank": 6,
           "name": "Marvin Gaye",
           "plays": 22,
-          "new": true,
+          "was": 6,
           "image": "https://i.scdn.co/image/f69e669cd95c6008c6220fd060982ff9516ed636"
         },
         {
           "rank": 7,
-          "name": "A$AP Rocky",
-          "plays": 22,
-          "was": 8,
-          "image": "https://i.scdn.co/image/ab67616100005174ad160b333f9a240f84aff7d7"
+          "name": "A$AP Mob",
+          "plays": 21,
+          "was": 18,
+          "image": "https://i.scdn.co/image/ab67616100005174566918b7180f8965defe862e"
         },
         {
           "rank": 8,
-          "name": "Jimi Hendrix",
-          "plays": 18,
-          "was": 5,
-          "image": "https://i.scdn.co/image/ab6761610000517490c8b988fa6e6b40e0d0bf81"
+          "name": "50 Cent",
+          "plays": 21,
+          "was": 22,
+          "image": "https://i.scdn.co/image/963d01f8d5bf15d44b493c3b83e2694f029e3b45"
         },
         {
           "rank": 9,
           "name": "Travis Scott",
           "plays": 17,
-          "was": 11,
+          "was": 9,
           "image": "https://i.scdn.co/image/ab6761610000517419c2790744c792d05570bb71"
         },
         {
           "rank": 10,
           "name": "Future",
           "plays": 16,
-          "was": 6,
+          "was": 10,
           "image": "https://i.scdn.co/image/ab676161000051742c472c891062acb4f3068583"
         },
         {
           "rank": 11,
-          "name": "Freddie Gibbs",
-          "plays": 15,
-          "was": 16,
-          "image": "https://i.scdn.co/image/ab67616100005174499def7bd0369aa26a22273c"
+          "name": "Jimi Hendrix",
+          "plays": 16,
+          "was": 8,
+          "image": "https://i.scdn.co/image/ab6761610000517490c8b988fa6e6b40e0d0bf81"
         },
         {
           "rank": 12,
-          "name": "Kendrick Lamar",
-          "plays": 15,
-          "was": 13,
-          "image": "https://i.scdn.co/image/ab6761610000517439ba6dcd4355c03de0b50918"
-        },
-        {
-          "rank": 13,
-          "name": "21 Savage",
-          "plays": 15,
-          "was": 14,
-          "image": "https://i.scdn.co/image/ab676161000051744f8f76117470957c0e81e5b2"
-        },
-        {
-          "rank": 14,
-          "name": "Guns N' Roses",
-          "plays": 15,
-          "was": 7,
-          "image": "https://i.scdn.co/image/ab6761610000517450defaf9fc059a1efc541f4c"
-        },
-        {
-          "rank": 15,
           "name": "Chief Keef",
-          "plays": 14,
+          "plays": 15,
           "was": 15,
           "image": "https://i.scdn.co/image/ab67616100005174e816aaf5f96c04fdfa8fadc7"
         },
         {
+          "rank": 13,
+          "name": "Freddie Gibbs",
+          "plays": 15,
+          "was": 11,
+          "image": "https://i.scdn.co/image/ab67616100005174499def7bd0369aa26a22273c"
+        },
+        {
+          "rank": 14,
+          "name": "Kendrick Lamar",
+          "plays": 15,
+          "was": 12,
+          "image": "https://i.scdn.co/image/ab6761610000517439ba6dcd4355c03de0b50918"
+        },
+        {
+          "rank": 15,
+          "name": "21 Savage",
+          "plays": 15,
+          "was": 13,
+          "image": "https://i.scdn.co/image/ab676161000051744f8f76117470957c0e81e5b2"
+        },
+        {
           "rank": 16,
-          "name": "Snoop Dogg",
-          "plays": 12,
-          "was": 17,
-          "image": "https://i.scdn.co/image/ab67616100005174c19a88576ebe6fcbb325c297"
+          "name": "A$AP Rocky",
+          "plays": 13,
+          "was": 7,
+          "image": "https://i.scdn.co/image/ab67616100005174ad160b333f9a240f84aff7d7"
         },
         {
           "rank": 17,
-          "name": "Jul",
-          "plays": 10,
-          "was": 20,
-          "image": "https://i.scdn.co/image/ab67616100005174aa70253f73793a0ff061069e"
+          "name": "Guns N' Roses",
+          "plays": 13,
+          "was": 14,
+          "image": "https://i.scdn.co/image/ab6761610000517450defaf9fc059a1efc541f4c"
         },
         {
           "rank": 18,
-          "name": "A$AP Mob",
-          "plays": 9,
-          "was": 19,
-          "image": "https://i.scdn.co/image/ab67616100005174566918b7180f8965defe862e"
+          "name": "Jul",
+          "plays": 12,
+          "was": 17,
+          "image": "https://i.scdn.co/image/ab67616100005174aa70253f73793a0ff061069e"
         },
         {
           "rank": 19,
-          "name": "Stevie Wonder",
-          "plays": 6,
-          "new": true,
-          "image": "https://i.scdn.co/image/37c7875911b1d8195b05d40061a86bd01908a0d9"
+          "name": "Young Thug",
+          "plays": 10,
+          "was": 5,
+          "image": "https://i.scdn.co/image/ab676161000051749f2fb33940aac624dc5d100d"
         },
         {
           "rank": 20,
-          "name": "Lil Baby",
-          "plays": 6,
-          "was": 18,
-          "image": "https://i.scdn.co/image/ab67616100005174345f9be864ad543c7597936e"
+          "name": "Max B",
+          "plays": 8,
+          "new": true,
+          "image": "https://i.scdn.co/image/ab67616100005174d506af2354c75870a686bbcf"
         },
         {
           "rank": 21,
-          "name": "KIDS SEE GHOSTS",
+          "name": "Stevie Wonder",
           "plays": 6,
-          "was": 24,
-          "image": "https://i.scdn.co/image/ab6761610000517422c693c66a5494d88194d543"
+          "was": 19,
+          "image": "https://i.scdn.co/image/37c7875911b1d8195b05d40061a86bd01908a0d9"
         },
         {
           "rank": 22,
-          "name": "50 Cent",
+          "name": "KIDS SEE GHOSTS",
           "plays": 6,
           "was": 21,
-          "image": "https://i.scdn.co/image/963d01f8d5bf15d44b493c3b83e2694f029e3b45"
+          "image": "https://i.scdn.co/image/ab6761610000517422c693c66a5494d88194d543"
         },
         {
           "rank": 23,
-          "name": "Gucci Mane",
-          "plays": 5,
-          "was": 27,
-          "image": "https://i.scdn.co/image/ab67616100005174b9b77f64bd278ffde2c94428"
-        },
-        {
-          "rank": 24,
           "name": "Kanye West",
-          "plays": 4,
-          "was": 28,
+          "plays": 5,
+          "was": 24,
           "image": "https://i.scdn.co/image/ab676161000051746e835a500e791bf9c27a422a"
         },
         {
+          "rank": 24,
+          "name": "Gucci Mane",
+          "plays": 5,
+          "was": 23,
+          "image": "https://i.scdn.co/image/ab67616100005174b9b77f64bd278ffde2c94428"
+        },
+        {
           "rank": 25,
-          "name": "Gunna",
-          "plays": 4,
-          "was": 22,
-          "image": "https://i.scdn.co/image/ab67616100005174b99bd0e431142f2919a58276"
+          "name": "Migos",
+          "plays": 3,
+          "was": 29,
+          "image": "https://i.scdn.co/image/ab67616100005174f4593f7b778219838d858c34"
         },
         {
           "rank": 26,
-          "name": "6ix9ine",
+          "name": "Alpha Wann",
           "plays": 3,
           "new": true,
-          "image": "https://i.scdn.co/image/ab67616100005174f2ce0f1899ab2bf14a4eb286"
+          "image": "https://i.scdn.co/image/ab67616100005174d308bf91fbbf4c9cf8cecc05"
         },
         {
           "rank": 27,
-          "name": "sweve!",
+          "name": "6ix9ine",
           "plays": 3,
           "was": 26,
-          "image": "https://i.scdn.co/image/ab67616100005174be076553beaf44992fe5e41b"
+          "image": "https://i.scdn.co/image/ab67616100005174f2ce0f1899ab2bf14a4eb286"
         },
         {
           "rank": 28,
           "name": "Elvin Bishop",
           "plays": 3,
-          "was": 30,
+          "was": 28,
           "image": "https://i.scdn.co/image/ab676161000051742f2e3f982b2cd24a798246c6"
         },
         {
           "rank": 29,
-          "name": "Migos",
-          "plays": 3,
-          "was": 25,
-          "image": "https://i.scdn.co/image/ab67616100005174f4593f7b778219838d858c34"
-        },
-        {
-          "rank": 30,
           "name": "Kodak Black",
           "plays": 3,
-          "was": 12,
+          "was": 30,
           "image": "https://i.scdn.co/image/ab67616100005174cbca429e353792c21e52edae"
         },
         {
+          "rank": 30,
+          "name": "Lil Uzi Vert",
+          "plays": 2,
+          "new": true,
+          "image": "https://i.scdn.co/image/ab676161000051740eb7019b6bb9ce078a9ac03b"
+        },
+        {
           "rank": 31,
-          "name": "Three 6 Mafia",
-          "plays": 3,
-          "was": 29,
-          "image": "https://i.scdn.co/image/ab67616100005174697a2395da5148557c36af55"
-        },
-        {
-          "rank": 32,
-          "name": "Booba",
-          "plays": 2,
-          "was": 23,
-          "image": "https://i.scdn.co/image/ab6761610000517496b3ab10e89bad078d125c3a"
-        },
-        {
-          "rank": 33,
-          "name": "Lenny Kravitz",
-          "plays": 2,
-          "new": true,
-          "image": "https://i.scdn.co/image/ab67616100005174e0cf058473839f1c9f49937e"
-        },
-        {
-          "rank": 34,
-          "name": "Jeezy",
-          "plays": 2,
-          "was": 32,
-          "image": "https://i.scdn.co/image/ab67616100005174075a4c9d6da66addd8247c12"
-        },
-        {
-          "rank": 35,
-          "name": "Kool & The Gang",
-          "plays": 2,
-          "was": 34,
-          "image": "https://i.scdn.co/image/ab6761610000517400d9d2a934212583ac11e184"
-        },
-        {
-          "rank": 36,
-          "name": "Patrick Sébastien",
-          "plays": 2,
-          "was": 35,
-          "image": "https://i.scdn.co/image/ab67616100005174b100328726a8251ab87b1808"
-        },
-        {
-          "rank": 37,
-          "name": "Frank Sinatra",
-          "plays": 1,
-          "new": true,
-          "image": "https://i.scdn.co/image/883de3e492364891543bc0313ffe516626778a16"
-        },
-        {
-          "rank": 38,
-          "name": "Dr. Dre",
-          "plays": 1,
-          "new": true,
-          "image": "https://i.scdn.co/image/ab6772690000dd22250b3af4b06e1fcf538d398b"
-        },
-        {
-          "rank": 39,
-          "name": "Daft Punk",
-          "plays": 1,
-          "new": true,
-          "image": "https://i.scdn.co/image/ab67616100005174d3aa7cc0e419b6c459b08e8e"
-        },
-        {
-          "rank": 40,
-          "name": "Bob Marley & The Wailers",
-          "plays": 1,
-          "new": true,
-          "image": "https://i.scdn.co/image/4cd57e5e12ea2c24644c40886d65a9b22eca9802"
-        },
-        {
-          "rank": 41,
-          "name": "YoungBoy Never Broke Again",
-          "plays": 1,
-          "new": true,
-          "image": "https://i.scdn.co/image/ab67616100005174776e469c846c205685141317"
-        },
-        {
-          "rank": 42,
           "name": "ScHoolboy Q",
-          "plays": 1,
-          "new": true,
+          "plays": 2,
+          "was": 42,
           "image": "https://i.scdn.co/image/ab67616100005174a59f2f483877c8d0142f71f3"
         },
         {
-          "rank": 43,
-          "name": "JAŸ-Z",
+          "rank": 32,
+          "name": "Gunna",
+          "plays": 2,
+          "was": 25,
+          "image": "https://i.scdn.co/image/ab67616100005174b99bd0e431142f2919a58276"
+        },
+        {
+          "rank": 33,
+          "name": "Ice Cube",
+          "plays": 2,
+          "new": true,
+          "image": "https://i.scdn.co/image/ab67616100005174650e79afafd00492e33d7b8c"
+        },
+        {
+          "rank": 34,
+          "name": "Gambino",
+          "plays": 2,
+          "new": true,
+          "image": "https://i.scdn.co/image/ab6761610000517417f51d214d2a2f646af5efa7"
+        },
+        {
+          "rank": 35,
+          "name": "Booba",
+          "plays": 2,
+          "was": 32,
+          "image": "https://i.scdn.co/image/ab6761610000517496b3ab10e89bad078d125c3a"
+        },
+        {
+          "rank": 36,
+          "name": "Lenny Kravitz",
+          "plays": 2,
+          "was": 33,
+          "image": "https://i.scdn.co/image/ab67616100005174e0cf058473839f1c9f49937e"
+        },
+        {
+          "rank": 37,
+          "name": "Lil Baby",
+          "plays": 2,
+          "was": 20,
+          "image": "https://i.scdn.co/image/ab67616100005174345f9be864ad543c7597936e"
+        },
+        {
+          "rank": 38,
+          "name": "Jeezy",
+          "plays": 2,
+          "was": 34,
+          "image": "https://i.scdn.co/image/ab67616100005174075a4c9d6da66addd8247c12"
+        },
+        {
+          "rank": 39,
+          "name": "Pitbull",
           "plays": 1,
           "new": true,
-          "image": "https://i.scdn.co/image/ab6761610000517473de139b5475bf01f2bff759"
+          "image": "https://i.scdn.co/image/ab67616100005174700606d9484bcfff3fba700d"
+        },
+        {
+          "rank": 40,
+          "name": "Three 6 Mafia",
+          "plays": 1,
+          "was": 31,
+          "image": "https://i.scdn.co/image/ab67616100005174697a2395da5148557c36af55"
+        },
+        {
+          "rank": 41,
+          "name": "Lou Reed",
+          "plays": 1,
+          "new": true,
+          "image": "https://i.scdn.co/image/49b8173759e47ed5e74d1c7c11a932e4dc6a91f9"
+        },
+        {
+          "rank": 42,
+          "name": "F.L.Y. (Fast Life Yungstaz)",
+          "plays": 1,
+          "new": true,
+          "image": "https://i.scdn.co/image/ab676161000051743143469eb5154b0f0e4cf415"
+        },
+        {
+          "rank": 43,
+          "name": "DMX",
+          "plays": 1,
+          "new": true,
+          "image": "https://i.scdn.co/image/ab67616100005174cb1663ad23538120ad7a20c3"
         },
         {
           "rank": 44,
-          "name": "Huncho Jack",
+          "name": "David Bowie",
           "plays": 1,
           "new": true,
-          "image": "https://i.scdn.co/image/ab67616d00001e02631973893e94d01cfcdf0e5e"
+          "image": "https://i.scdn.co/image/ab67616100005174b78f77c5583ae99472dd4a49"
         },
         {
           "rank": 45,
-          "name": "2Pac",
+          "name": "The Mamas & The Papas",
           "plays": 1,
           "new": true,
-          "image": "https://i.scdn.co/image/ab676161000051747f5cc432c9c109248ebec1ac"
+          "image": "https://i.scdn.co/image/ab676161000051744626b4e3185058d73c9ec7a7"
         },
         {
           "rank": 46,
-          "name": "DJ ESCO",
+          "name": "SZA",
           "plays": 1,
-          "was": 37,
-          "image": "https://i.scdn.co/image/ab6761610000517437b905254dde645c19f0b6b7"
+          "new": true,
+          "image": "https://i.scdn.co/image/ab67616100005174fd0a9fb6c252a3ba44079acf"
         },
         {
           "rank": 47,
-          "name": "Lonnie Liston Smith",
+          "name": "Quavo",
           "plays": 1,
-          "was": 38,
-          "image": "https://i.scdn.co/image/880d52962c84bc51b9a68bcc79b8d9b5401dfec8"
+          "new": true,
+          "image": "https://i.scdn.co/image/ab67616100005174516b687c9a1571dd3ecb5e05"
         },
         {
           "rank": 48,
-          "name": "Beck",
+          "name": "Electric Guest",
           "plays": 1,
-          "was": 39,
-          "image": "https://i.scdn.co/image/ab67616100005174ca0e2c67ba619791fec07dfa"
+          "new": true,
+          "image": "https://i.scdn.co/image/ab6761610000517427f9d4b1787f1e468991281e"
         },
         {
           "rank": 49,
-          "name": "Rupert Holmes",
+          "name": "La Fève",
           "plays": 1,
-          "was": 40,
-          "image": "https://i.scdn.co/image/508083629a80d450fb30581351b47e844a54031a"
+          "new": true,
+          "image": "https://i.scdn.co/image/ab67616100005174a400412a7cbdc913db7821a7"
         },
         {
           "rank": 50,
-          "name": "Naomi Akimoto",
+          "name": "Glen Campbell",
           "plays": 1,
-          "was": 41,
-          "image": "https://i.scdn.co/image/ab67616d00001e0284835aa4a1fe1885db66318f"
+          "new": true,
+          "image": "https://i.scdn.co/image/ab6761610000517464f0f928da3d4ff7746a2df1"
         }
       ],
       "tracks": [
         {
           "rank": 1,
+          "name": "Let's Groove",
+          "artist": "Earth, Wind & Fire",
+          "plays": 9,
+          "was": 3,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02e691caf11b86a3729899a304"
+        },
+        {
+          "rank": 2,
           "name": "Kiss",
           "artist": "Prince",
-          "plays": 16,
+          "plays": 9,
           "was": 1,
           "cover": "https://i.scdn.co/image/ab67616d00001e0223cc0f0a925845a3de4aca38"
         },
         {
-          "rank": 2,
-          "name": "Anotherloverholenyohead",
-          "artist": "Prince",
-          "plays": 10,
-          "was": 10,
-          "cover": "https://i.scdn.co/image/ab67616d00001e0223cc0f0a925845a3de4aca38"
-        },
-        {
           "rank": 3,
-          "name": "Let's Groove",
+          "name": "Lady Sun",
           "artist": "Earth, Wind & Fire",
-          "plays": 8,
-          "was": 5,
+          "plays": 7,
+          "was": 6,
           "cover": "https://i.scdn.co/image/ab67616d00001e02e691caf11b86a3729899a304"
         },
         {
           "rank": 4,
-          "name": "Sometimes It Snows in April",
+          "name": "Anotherloverholenyohead",
           "artist": "Prince",
           "plays": 7,
-          "was": 28,
+          "was": 2,
           "cover": "https://i.scdn.co/image/ab67616d00001e0223cc0f0a925845a3de4aca38"
         },
         {
           "rank": 5,
-          "name": "Girls & Boys",
-          "artist": "Prince",
-          "plays": 7,
-          "was": 9,
-          "cover": "https://i.scdn.co/image/ab67616d00001e0223cc0f0a925845a3de4aca38"
+          "name": "I've Had Enough",
+          "artist": "Earth, Wind & Fire",
+          "plays": 6,
+          "was": 15,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02e691caf11b86a3729899a304"
         },
         {
           "rank": 6,
-          "name": "Lady Sun",
+          "name": "You Are a Winner",
           "artist": "Earth, Wind & Fire",
           "plays": 6,
-          "was": 12,
+          "was": 16,
           "cover": "https://i.scdn.co/image/ab67616d00001e02e691caf11b86a3729899a304"
         },
         {
           "rank": 7,
-          "name": "Don't Stop 'Til You Get Enough",
-          "artist": "Michael Jackson",
-          "plays": 5,
-          "was": 29,
-          "cover": "https://i.scdn.co/image/ab67616d00001e022b74bf21c7e4f56758610949"
+          "name": "Kalimba Tree",
+          "artist": "Earth, Wind & Fire",
+          "plays": 6,
+          "was": 17,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02e691caf11b86a3729899a304"
         },
         {
           "rank": 8,
-          "name": "Mountains",
-          "artist": "Prince",
-          "plays": 5,
-          "was": 20,
-          "cover": "https://i.scdn.co/image/ab67616d00001e0223cc0f0a925845a3de4aca38"
+          "name": "Evolution Orange",
+          "artist": "Earth, Wind & Fire",
+          "plays": 6,
+          "was": 18,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02e691caf11b86a3729899a304"
         },
         {
           "rank": 9,
-          "name": "Venus De Milo",
-          "artist": "Prince",
-          "plays": 5,
-          "was": 21,
-          "cover": "https://i.scdn.co/image/ab67616d00001e0223cc0f0a925845a3de4aca38"
+          "name": "My Love",
+          "artist": "Earth, Wind & Fire",
+          "plays": 6,
+          "was": 19,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02e691caf11b86a3729899a304"
         },
         {
           "rank": 10,
-          "name": "Life Can Be so Nice",
-          "artist": "Prince",
-          "plays": 5,
-          "was": 22,
-          "cover": "https://i.scdn.co/image/ab67616d00001e0223cc0f0a925845a3de4aca38"
+          "name": "Vanessa",
+          "artist": "Doc Gynéco",
+          "plays": 6,
+          "new": true,
+          "cover": "https://i.scdn.co/image/ab67616d00001e028d79dede1ba859b25532ca90"
         },
         {
           "rank": 11,
-          "name": "Under the Cherry Moon",
-          "artist": "Prince",
-          "plays": 5,
-          "was": 23,
-          "cover": "https://i.scdn.co/image/ab67616d00001e0223cc0f0a925845a3de4aca38"
+          "name": "Né ici",
+          "artist": "Doc Gynéco",
+          "plays": 6,
+          "new": true,
+          "cover": "https://i.scdn.co/image/ab67616d00001e028d79dede1ba859b25532ca90"
         },
         {
           "rank": 12,
-          "name": "I Wonder U",
-          "artist": "Prince",
+          "name": "Wanna Be With You",
+          "artist": "Earth, Wind & Fire",
           "plays": 5,
-          "was": 24,
-          "cover": "https://i.scdn.co/image/ab67616d00001e0223cc0f0a925845a3de4aca38"
+          "was": 22,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02e691caf11b86a3729899a304"
         },
         {
           "rank": 13,
-          "name": "New Position",
-          "artist": "Prince",
+          "name": "Passement de jambes",
+          "artist": "Doc Gynéco",
           "plays": 5,
-          "was": 25,
-          "cover": "https://i.scdn.co/image/ab67616d00001e0223cc0f0a925845a3de4aca38"
+          "new": true,
+          "cover": "https://i.scdn.co/image/ab67616d00001e028d79dede1ba859b25532ca90"
         },
         {
           "rank": 14,
-          "name": "Christopher Tracy's Parade",
-          "artist": "Prince",
+          "name": "Nirvana",
+          "artist": "Doc Gynéco",
           "plays": 5,
-          "was": 26,
-          "cover": "https://i.scdn.co/image/ab67616d00001e0223cc0f0a925845a3de4aca38"
+          "new": true,
+          "cover": "https://i.scdn.co/image/ab67616d00001e028d79dede1ba859b25532ca90"
         },
         {
           "rank": 15,
-          "name": "I've Had Enough",
-          "artist": "Earth, Wind & Fire",
+          "name": "Dans ma rue (High for the Chronic !)",
+          "artist": "Doc Gynéco",
           "plays": 5,
           "new": true,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02e691caf11b86a3729899a304"
+          "cover": "https://i.scdn.co/image/ab67616d00001e028d79dede1ba859b25532ca90"
         },
         {
           "rank": 16,
-          "name": "You Are a Winner",
-          "artist": "Earth, Wind & Fire",
-          "plays": 5,
-          "was": 30,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02e691caf11b86a3729899a304"
+          "name": "Digits",
+          "artist": "Young Thug",
+          "plays": 4,
+          "was": 23,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02a875c3ec944b4f164ab5c350"
         },
         {
           "rank": 17,
-          "name": "Kalimba Tree",
+          "name": "The Changing Times",
           "artist": "Earth, Wind & Fire",
-          "plays": 5,
-          "was": 31,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02e691caf11b86a3729899a304"
-        },
-        {
-          "rank": 18,
-          "name": "Evolution Orange",
-          "artist": "Earth, Wind & Fire",
-          "plays": 5,
-          "was": 32,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02e691caf11b86a3729899a304"
-        },
-        {
-          "rank": 19,
-          "name": "My Love",
-          "artist": "Earth, Wind & Fire",
-          "plays": 5,
+          "plays": 4,
           "was": 33,
           "cover": "https://i.scdn.co/image/ab67616d00001e02e691caf11b86a3729899a304"
         },
         {
-          "rank": 20,
-          "name": "All Along the Watchtower",
-          "artist": "Jimi Hendrix",
+          "rank": 18,
+          "name": "Sometimes It Snows in April",
+          "artist": "Prince",
           "plays": 4,
+          "was": 4,
+          "cover": "https://i.scdn.co/image/ab67616d00001e0223cc0f0a925845a3de4aca38"
+        },
+        {
+          "rank": 19,
+          "name": "Girls & Boys",
+          "artist": "Prince",
+          "plays": 4,
+          "was": 5,
+          "cover": "https://i.scdn.co/image/ab67616d00001e0223cc0f0a925845a3de4aca38"
+        },
+        {
+          "rank": 20,
+          "name": "Italia",
+          "artist": "Jul",
+          "plays": 3,
           "new": true,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02522088789d49e216d9818292"
+          "cover": "https://i.scdn.co/image/ab67616d00001e02e8bfa118111223daf1b7341b"
         },
         {
           "rank": 21,
-          "name": "Workin' Day and Night",
-          "artist": "Michael Jackson",
-          "plays": 4,
+          "name": "London Town (feat. A$AP Rocky, A$AP Ant & Playboi Carti)",
+          "artist": "A$AP Mob",
+          "plays": 3,
           "new": true,
-          "cover": "https://i.scdn.co/image/ab67616d00001e022b74bf21c7e4f56758610949"
+          "cover": "https://i.scdn.co/image/ab67616d00001e0289deb057b142b1b37fac41a3"
         },
         {
           "rank": 22,
-          "name": "Wanna Be With You",
+          "name": "Boogie Wonderland (with The Emotions)",
           "artist": "Earth, Wind & Fire",
-          "plays": 4,
-          "new": true,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02e691caf11b86a3729899a304"
+          "plays": 3,
+          "was": 38,
+          "cover": "https://i.scdn.co/image/ab67616d00001e028b2238ebc2b233ba73b8c4ca"
         },
         {
           "rank": 23,
-          "name": "Digits",
-          "artist": "Young Thug",
-          "plays": 4,
-          "was": 13,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02a875c3ec944b4f164ab5c350"
+          "name": "Si tu crois que je pèze",
+          "artist": "Doc Gynéco",
+          "plays": 3,
+          "new": true,
+          "cover": "https://i.scdn.co/image/ab67616d00001e028d79dede1ba859b25532ca90"
         },
         {
           "rank": 24,
-          "name": "Mercy Mercy Me (The Ecology)",
-          "artist": "Marvin Gaye",
+          "name": "HIGHJACK",
+          "artist": "A$AP Rocky",
           "plays": 3,
           "new": true,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02b36949bee43217351961ffbc"
+          "cover": "https://i.scdn.co/image/ab67616d00001e02588dda00d43cd9b2566de08f"
         },
         {
           "rank": 25,
-          "name": "God Is Love",
+          "name": "Mercy Mercy Me (The Ecology)",
           "artist": "Marvin Gaye",
           "plays": 3,
-          "new": true,
+          "was": 24,
           "cover": "https://i.scdn.co/image/ab67616d00001e02b36949bee43217351961ffbc"
         },
         {
           "rank": 26,
-          "name": "Save The Children",
+          "name": "God Is Love",
           "artist": "Marvin Gaye",
           "plays": 3,
-          "new": true,
+          "was": 25,
           "cover": "https://i.scdn.co/image/ab67616d00001e02b36949bee43217351961ffbc"
         },
         {
           "rank": 27,
-          "name": "Flyin' High (In The Friendly Sky)",
+          "name": "Save The Children",
           "artist": "Marvin Gaye",
           "plays": 3,
-          "new": true,
+          "was": 26,
           "cover": "https://i.scdn.co/image/ab67616d00001e02b36949bee43217351961ffbc"
         },
         {
           "rank": 28,
-          "name": "Inner City Blues (Make Me Wanna Holler)",
+          "name": "Flyin' High (In The Friendly Sky)",
           "artist": "Marvin Gaye",
           "plays": 3,
-          "new": true,
+          "was": 27,
           "cover": "https://i.scdn.co/image/ab67616d00001e02b36949bee43217351961ffbc"
         },
         {
           "rank": 29,
-          "name": "GUMMO",
-          "artist": "6ix9ine",
+          "name": "Inner City Blues (Make Me Wanna Holler)",
+          "artist": "Marvin Gaye",
           "plays": 3,
-          "new": true,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02a48b3ad2c1bc2e1721be9fd6"
+          "was": 28,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02b36949bee43217351961ffbc"
         },
         {
           "rank": 30,
-          "name": "Chicago",
-          "artist": "Michael Jackson",
+          "name": "GUMMO",
+          "artist": "6ix9ine",
           "plays": 3,
-          "new": true,
-          "cover": "https://i.scdn.co/image/ab67616d00001e0235f36cb686b0d5a12ab3a9f0"
+          "was": 29,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02a48b3ad2c1bc2e1721be9fd6"
         },
         {
           "rank": 31,
           "name": "Man in the Mirror - 2012 Remaster",
           "artist": "Michael Jackson",
           "plays": 3,
-          "new": true,
+          "was": 31,
           "cover": "https://i.scdn.co/image/ab67616d00001e02eb2087dcd1eb61f833bdedff"
         },
         {
           "rank": 32,
-          "name": "Do U Lie?",
-          "artist": "Prince",
-          "plays": 3,
-          "new": true,
-          "cover": "https://i.scdn.co/image/ab67616d00001e0223cc0f0a925845a3de4aca38"
-        },
-        {
-          "rank": 33,
-          "name": "The Changing Times",
-          "artist": "Earth, Wind & Fire",
-          "plays": 3,
-          "new": true,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02e691caf11b86a3729899a304"
-        },
-        {
-          "rank": 34,
-          "name": "Baby I'm a Star",
-          "artist": "Prince",
-          "plays": 3,
-          "was": 49,
-          "cover": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782"
-        },
-        {
-          "rank": 35,
-          "name": "Sum 2 Prove",
-          "artist": "Lil Baby",
-          "plays": 3,
-          "was": 34,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02f46a9ad551acbdab8f72fd89"
-        },
-        {
-          "rank": 36,
-          "name": "Picture Perfect",
-          "artist": "sweve!",
-          "plays": 3,
-          "was": 6,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02de04792fead5e77dd82eaba3"
-        },
-        {
-          "rank": 37,
           "name": "Fooled Around And Fell In Love",
           "artist": "Elvin Bishop",
           "plays": 3,
-          "was": 35,
+          "was": 37,
           "cover": "https://i.scdn.co/image/ab67616d00001e02a54206560d96e227110290a1"
         },
         {
-          "rank": 38,
-          "name": "Boogie Wonderland (with The Emotions)",
-          "artist": "Earth, Wind & Fire",
-          "plays": 3,
-          "was": 2,
-          "cover": "https://i.scdn.co/image/ab67616d00001e028b2238ebc2b233ba73b8c4ca"
-        },
-        {
-          "rank": 39,
+          "rank": 33,
           "name": "PUFFIN ON ZOOTIEZ",
           "artist": "Future",
           "plays": 3,
-          "was": 38,
+          "was": 39,
           "cover": "https://i.scdn.co/image/ab67616d00001e021692599c8c0f98e470c68106"
         },
         {
-          "rank": 40,
-          "name": "Life Goes On",
-          "artist": "Lil Baby",
-          "plays": 3,
-          "was": 3,
-          "cover": "https://i.scdn.co/image/ab67616d00001e026cab41f8c84d6164976400d4"
-        },
-        {
-          "rank": 41,
-          "name": "one of wun",
-          "artist": "Gunna",
-          "plays": 3,
-          "was": 4,
-          "cover": "https://i.scdn.co/image/ab67616d00001e029a0cbe7c93bc691f48f356ed"
-        },
-        {
-          "rank": 42,
-          "name": "Window Shopper",
-          "artist": "50 Cent",
-          "plays": 3,
-          "was": 19,
-          "cover": "https://i.scdn.co/image/ab67616d00001e024a3de788d0aecc7c9b06cfc8"
-        },
-        {
-          "rank": 43,
+          "rank": 34,
           "name": "You Ain't Got Nuthin",
           "artist": "Lil Wayne",
           "plays": 3,
-          "was": 40,
+          "was": 43,
           "cover": "https://i.scdn.co/image/ab67616d00001e0233ebdffaa447ff19ce9f24bb"
         },
         {
-          "rank": 44,
+          "rank": 35,
           "name": "Paradise City",
           "artist": "Guns N' Roses",
           "plays": 3,
-          "was": 42,
+          "was": 44,
           "cover": "https://i.scdn.co/image/ab67616d00001e0221ebf49b3292c3f0f575f0f5"
         },
         {
-          "rank": 45,
-          "name": "You Are The Sunshine Of My Life",
-          "artist": "Stevie Wonder",
+          "rank": 36,
+          "name": "Narcos",
+          "artist": "Migos",
           "plays": 2,
           "new": true,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02a14b08b9a6616e121df5e8b0"
+          "cover": "https://i.scdn.co/image/ab67616d00001e029c188c494d8bfaf895411890"
         },
         {
-          "rank": 46,
-          "name": "It Ain't Over 'Til It's Over",
-          "artist": "Lenny Kravitz",
+          "rank": 37,
+          "name": "Love Me",
+          "artist": "Lil Wayne",
           "plays": 2,
           "new": true,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02bfc19627a4a3a604c0a195e5"
+          "cover": "https://i.scdn.co/image/ab67616d00001e0280c64a084164867806ea617a"
         },
         {
-          "rank": 47,
-          "name": "C'est le son de la gratte",
+          "rank": 38,
+          "name": "Man Of The Year",
+          "artist": "ScHoolboy Q",
+          "plays": 2,
+          "new": true,
+          "cover": "https://i.scdn.co/image/ab67616d00001e0236977e237a8f70ec6c990636"
+        },
+        {
+          "rank": 39,
+          "name": "Lemonade",
+          "artist": "Gucci Mane",
+          "plays": 2,
+          "new": true,
+          "cover": "https://i.scdn.co/image/ab67616d00001e022329c198bf2331d1cc08c523"
+        },
+        {
+          "rank": 40,
+          "name": "Winnin",
+          "artist": "Chief Keef",
+          "plays": 2,
+          "new": true,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02d12aac85fdc8f9eadeadd3fb"
+        },
+        {
+          "rank": 41,
+          "name": "J'oublie tout",
           "artist": "Jul",
           "plays": 2,
           "new": true,
-          "cover": "https://i.scdn.co/image/ab67616d00001e029bc3e80d5e9fb9bde9df0e71"
+          "cover": "https://i.scdn.co/image/ab67616d00001e0285d9fb2e7833cb239769c02d"
+        },
+        {
+          "rank": 42,
+          "name": "Parfum quartier",
+          "artist": "Jul",
+          "plays": 2,
+          "new": true,
+          "cover": "https://i.scdn.co/image/ab67616d00001e0243c8b89de39bc66cf21c4674"
+        },
+        {
+          "rank": 43,
+          "name": "one of wun",
+          "artist": "Gunna",
+          "plays": 2,
+          "was": 41,
+          "cover": "https://i.scdn.co/image/ab67616d00001e029a0cbe7c93bc691f48f356ed"
+        },
+        {
+          "rank": 44,
+          "name": "Runner (feat. A$AP Ant & Lil Uzi Vert)",
+          "artist": "A$AP Mob",
+          "plays": 2,
+          "new": true,
+          "cover": "https://i.scdn.co/image/ab67616d00001e0289deb057b142b1b37fac41a3"
+        },
+        {
+          "rank": 45,
+          "name": "Money Man (feat. A$AP Rocky, A$AP Nast & Yung Lord)",
+          "artist": "A$AP Mob",
+          "plays": 2,
+          "new": true,
+          "cover": "https://i.scdn.co/image/ab67616d00001e0289deb057b142b1b37fac41a3"
+        },
+        {
+          "rank": 46,
+          "name": "Nasty's World (feat. A$AP Nast & Onyx)",
+          "artist": "A$AP Mob",
+          "plays": 2,
+          "new": true,
+          "cover": "https://i.scdn.co/image/ab67616d00001e0289deb057b142b1b37fac41a3"
+        },
+        {
+          "rank": 47,
+          "name": "Young N***a Living (feat. A$AP Ferg, A$AP Ant & A$AP Twelvyy)",
+          "artist": "A$AP Mob",
+          "plays": 2,
+          "new": true,
+          "cover": "https://i.scdn.co/image/ab67616d00001e0289deb057b142b1b37fac41a3"
         },
         {
           "rank": 48,
-          "name": "March Madness",
-          "artist": "Future",
+          "name": "Way Hii (feat. A$AP Rocky, Wiz Khalifa, BJ The Chicago Kid & Buddy)",
+          "artist": "A$AP Mob",
           "plays": 2,
           "new": true,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02dc014d6cf51f0ff8bdd76764"
+          "cover": "https://i.scdn.co/image/ab67616d00001e0289deb057b142b1b37fac41a3"
         },
         {
           "rank": 49,
-          "name": "Wholy Holy",
-          "artist": "Marvin Gaye",
+          "name": "Crazy Brazy (feat. A$AP Rocky, A$AP Twelvyy & Key!)",
+          "artist": "A$AP Mob",
           "plays": 2,
           "new": true,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02b36949bee43217351961ffbc"
+          "cover": "https://i.scdn.co/image/ab67616d00001e0289deb057b142b1b37fac41a3"
         },
         {
           "rank": 50,
-          "name": "Right On",
-          "artist": "Marvin Gaye",
+          "name": "Yamborghini High (feat. Juicy J)",
+          "artist": "A$AP Mob",
           "plays": 2,
           "new": true,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02b36949bee43217351961ffbc"
+          "cover": "https://i.scdn.co/image/ab67616d00001e0289deb057b142b1b37fac41a3"
         }
       ],
       "albums": [
         {
           "rank": 1,
+          "name": "Raise!",
+          "artist": "Earth, Wind & Fire",
+          "plays": 55,
+          "was": 2,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02e691caf11b86a3729899a304"
+        },
+        {
+          "rank": 2,
           "name": "Parade - Music from the Motion Picture Under the Cherry Moon",
           "artist": "Prince",
-          "plays": 78,
+          "plays": 39,
           "was": 1,
           "cover": "https://i.scdn.co/image/ab67616d00001e0223cc0f0a925845a3de4aca38"
         },
         {
-          "rank": 2,
-          "name": "Raise!",
-          "artist": "Earth, Wind & Fire",
-          "plays": 46,
-          "was": 4,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02e691caf11b86a3729899a304"
-        },
-        {
           "rank": 3,
-          "name": "So Much Fun (Deluxe)",
-          "artist": "Young Thug",
-          "plays": 26,
-          "was": 2,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02caca74e1aa8e32cd44bb5c8f"
+          "name": "Premiere consultation",
+          "artist": "Doc Gynéco",
+          "plays": 37,
+          "new": true,
+          "cover": "https://i.scdn.co/image/ab67616d00001e028d79dede1ba859b25532ca90"
         },
         {
           "rank": 4,
           "name": "What's Going On",
           "artist": "Marvin Gaye",
           "plays": 22,
-          "new": true,
+          "was": 4,
           "cover": "https://i.scdn.co/image/ab67616d00001e02b36949bee43217351961ffbc"
         },
         {
@@ -800,63 +800,63 @@
           "name": "Tha Carter",
           "artist": "Lil Wayne",
           "plays": 22,
-          "was": 6,
+          "was": 5,
           "cover": "https://i.scdn.co/image/ab67616d00001e0225d0b54bd30205d4ed2d5599"
         },
         {
           "rank": 6,
-          "name": "Tha Carter III",
-          "artist": "Lil Wayne",
-          "plays": 19,
-          "was": 8,
-          "cover": "https://i.scdn.co/image/ab67616d00001e0233ebdffaa447ff19ce9f24bb"
+          "name": "Cozy Tapes: Vol. 1 Friends -",
+          "artist": "A$AP Mob",
+          "plays": 21,
+          "was": 21,
+          "cover": "https://i.scdn.co/image/ab67616d00001e0289deb057b142b1b37fac41a3"
         },
         {
           "rank": 7,
-          "name": "I Am",
-          "artist": "Earth, Wind & Fire",
-          "plays": 18,
-          "was": 3,
-          "cover": "https://i.scdn.co/image/ab67616d00001e028b2238ebc2b233ba73b8c4ca"
+          "name": "Get Rich Or Die Tryin'",
+          "artist": "50 Cent",
+          "plays": 20,
+          "was": 47,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02d843fabb75fef14010e30cae"
         },
         {
           "rank": 8,
-          "name": "Off the Wall",
-          "artist": "Michael Jackson",
-          "plays": 17,
-          "was": 17,
-          "cover": "https://i.scdn.co/image/ab67616d00001e022b74bf21c7e4f56758610949"
+          "name": "I Am",
+          "artist": "Earth, Wind & Fire",
+          "plays": 19,
+          "was": 7,
+          "cover": "https://i.scdn.co/image/ab67616d00001e028b2238ebc2b233ba73b8c4ca"
         },
         {
           "rank": 9,
-          "name": "ASTROWORLD",
-          "artist": "Travis Scott",
-          "plays": 17,
-          "was": 11,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32"
+          "name": "Tha Carter III",
+          "artist": "Lil Wayne",
+          "plays": 19,
+          "was": 6,
+          "cover": "https://i.scdn.co/image/ab67616d00001e0233ebdffaa447ff19ce9f24bb"
         },
         {
           "rank": 10,
-          "name": "Bad (Remastered)",
-          "artist": "Michael Jackson",
-          "plays": 16,
-          "new": true,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02eb2087dcd1eb61f833bdedff"
+          "name": "ASTROWORLD",
+          "artist": "Travis Scott",
+          "plays": 17,
+          "was": 9,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32"
         },
         {
           "rank": 11,
-          "name": "LIVE.LOVE.A$AP",
-          "artist": "A$AP Rocky",
-          "plays": 15,
-          "was": 16,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02c8ced8a4d6b6b61eb592f3dd"
+          "name": "Bad (Remastered)",
+          "artist": "Michael Jackson",
+          "plays": 16,
+          "was": 10,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02eb2087dcd1eb61f833bdedff"
         },
         {
           "rank": 12,
           "name": "Alfredo 2",
           "artist": "Freddie Gibbs",
           "plays": 15,
-          "was": 33,
+          "was": 12,
           "cover": "https://i.scdn.co/image/ab67616d00001e02e098f51a1a2ebb827dc6099a"
         },
         {
@@ -869,94 +869,78 @@
         },
         {
           "rank": 14,
+          "name": "good kid, m.A.A.d city (Deluxe)",
+          "artist": "Kendrick Lamar",
+          "plays": 14,
+          "was": 16,
+          "cover": "https://i.scdn.co/image/ab67616d00001e0278de8b28de36a74afc0348b5"
+        },
+        {
+          "rank": 15,
           "name": "Appetite For Destruction",
           "artist": "Guns N' Roses",
-          "plays": 15,
+          "plays": 13,
           "was": 14,
           "cover": "https://i.scdn.co/image/ab67616d00001e0221ebf49b3292c3f0f575f0f5"
         },
         {
-          "rank": 15,
-          "name": "Purple Rain",
-          "artist": "Prince",
-          "plays": 14,
-          "was": 7,
-          "cover": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782"
-        },
-        {
           "rank": 16,
-          "name": "good kid, m.A.A.d city (Deluxe)",
-          "artist": "Kendrick Lamar",
-          "plays": 14,
-          "was": 15,
-          "cover": "https://i.scdn.co/image/ab67616d00001e0278de8b28de36a74afc0348b5"
-        },
-        {
-          "rank": 17,
           "name": "Finally Rich",
           "artist": "Chief Keef",
           "plays": 12,
-          "was": 19,
+          "was": 17,
           "cover": "https://i.scdn.co/image/ab67616d00001e02a76616abf60ce17491e95891"
         },
         {
-          "rank": 18,
-          "name": "Doggystyle",
-          "artist": "Snoop Dogg",
-          "plays": 12,
-          "was": 20,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02733af86f8dea9692a3f59d29"
-        },
-        {
-          "rank": 19,
-          "name": "Thriller",
-          "artist": "Michael Jackson",
-          "plays": 11,
-          "new": true,
-          "cover": "https://i.scdn.co/image/ab67616d00001e0232a7d87248d1b75463483df5"
-        },
-        {
-          "rank": 20,
+          "rank": 17,
           "name": "Are You Experienced",
           "artist": "Jimi Hendrix",
           "plays": 10,
-          "was": 10,
+          "was": 20,
           "cover": "https://i.scdn.co/image/ab67616d00001e02c9adfbd773852e286faed040"
         },
         {
-          "rank": 21,
-          "name": "Cozy Tapes: Vol. 1 Friends -",
-          "artist": "A$AP Mob",
-          "plays": 9,
-          "was": 21,
-          "cover": "https://i.scdn.co/image/ab67616d00001e0289deb057b142b1b37fac41a3"
+          "rank": 18,
+          "name": "Thriller",
+          "artist": "Michael Jackson",
+          "plays": 10,
+          "was": 19,
+          "cover": "https://i.scdn.co/image/ab67616d00001e0232a7d87248d1b75463483df5"
         },
         {
-          "rank": 22,
-          "name": "Electric Ladyland",
-          "artist": "Jimi Hendrix",
+          "rank": 19,
+          "name": "Wave Pack",
+          "artist": "Max B",
           "plays": 8,
-          "was": 5,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02522088789d49e216d9818292"
+          "new": true,
+          "cover": "https://i.scdn.co/image/ab67616d00001e0249886a33144b99470fe7a413"
         },
         {
-          "rank": 23,
+          "rank": 20,
           "name": "56 Nights",
           "artist": "Future",
           "plays": 8,
-          "was": 18,
+          "was": 23,
           "cover": "https://i.scdn.co/image/ab67616d00001e02dc014d6cf51f0ff8bdd76764"
         },
         {
-          "rank": 24,
+          "rank": 21,
+          "name": "Electric Ladyland",
+          "artist": "Jimi Hendrix",
+          "plays": 6,
+          "was": 22,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02522088789d49e216d9818292"
+        },
+        {
+          "rank": 22,
           "name": "Talking Book",
           "artist": "Stevie Wonder",
           "plays": 6,
-          "new": true,
+          "was": 24,
           "cover": "https://i.scdn.co/image/ab67616d00001e02a14b08b9a6616e121df5e8b0"
         },
         {
-          "rank": 25,
+          "rank": 23,
           "name": "KIDS SEE GHOSTS",
           "artist": "KIDS SEE GHOSTS",
           "plays": 6,
@@ -964,204 +948,220 @@
           "cover": "https://i.scdn.co/image/ab67616d00001e02013c00ee367dd85396f79c82"
         },
         {
+          "rank": 24,
+          "name": "Slime Season 3",
+          "artist": "Young Thug",
+          "plays": 5,
+          "was": 27,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02a875c3ec944b4f164ab5c350"
+        },
+        {
+          "rank": 25,
+          "name": "LIVE.LOVE.A$AP",
+          "artist": "A$AP Rocky",
+          "plays": 4,
+          "was": 11,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02c8ced8a4d6b6b61eb592f3dd"
+        },
+        {
           "rank": 26,
           "name": "ye",
           "artist": "Kanye West",
           "plays": 4,
-          "was": 30,
+          "was": 26,
           "cover": "https://i.scdn.co/image/ab67616d00001e020cd942c1a864afa4e92d04f2"
         },
         {
           "rank": 27,
-          "name": "Slime Season 3",
-          "artist": "Young Thug",
-          "plays": 4,
-          "was": 31,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02a875c3ec944b4f164ab5c350"
-        },
-        {
-          "rank": 28,
           "name": "No Ceilings",
           "artist": "Lil Wayne",
           "plays": 4,
-          "was": 29,
+          "was": 28,
           "cover": "https://i.scdn.co/image/ab67616d00001e020ecc76569dda9830ac05be7e"
+        },
+        {
+          "rank": 28,
+          "name": "UNE MAIN LAVE L'AUTRE",
+          "artist": "Alpha Wann",
+          "plays": 3,
+          "new": true,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02842b2c6c258fbaa254ff3b2c"
         },
         {
           "rank": 29,
           "name": "L'ovni",
           "artist": "Jul",
           "plays": 3,
-          "new": true,
+          "was": 29,
           "cover": "https://i.scdn.co/image/ab67616d00001e029bc3e80d5e9fb9bde9df0e71"
         },
         {
           "rank": 30,
-          "name": "GUMMO",
-          "artist": "6ix9ine",
-          "plays": 3,
-          "new": true,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02a48b3ad2c1bc2e1721be9fd6"
-        },
-        {
-          "rank": 31,
-          "name": "XSCAPE",
-          "artist": "Michael Jackson",
-          "plays": 3,
-          "new": true,
-          "cover": "https://i.scdn.co/image/ab67616d00001e0235f36cb686b0d5a12ab3a9f0"
-        },
-        {
-          "rank": 32,
-          "name": "My Turn",
-          "artist": "Lil Baby",
-          "plays": 3,
-          "was": 34,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02f46a9ad551acbdab8f72fd89"
-        },
-        {
-          "rank": 33,
-          "name": "Picture Perfect",
-          "artist": "sweve!",
-          "plays": 3,
-          "was": 28,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02de04792fead5e77dd82eaba3"
-        },
-        {
-          "rank": 34,
-          "name": "Sure Feels Good: The Best Of Elvin Bishop",
-          "artist": "Elvin Bishop",
-          "plays": 3,
-          "was": 35,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02a54206560d96e227110290a1"
-        },
-        {
-          "rank": 35,
-          "name": "I NEVER LIKED YOU",
-          "artist": "Future",
-          "plays": 3,
-          "was": 36,
-          "cover": "https://i.scdn.co/image/ab67616d00001e021692599c8c0f98e470c68106"
-        },
-        {
-          "rank": 36,
-          "name": "Harder Than Ever",
-          "artist": "Lil Baby",
-          "plays": 3,
-          "was": 26,
-          "cover": "https://i.scdn.co/image/ab67616d00001e026cab41f8c84d6164976400d4"
-        },
-        {
-          "rank": 37,
-          "name": "One of Wun",
-          "artist": "Gunna",
-          "plays": 3,
-          "was": 27,
-          "cover": "https://i.scdn.co/image/ab67616d00001e029a0cbe7c93bc691f48f356ed"
-        },
-        {
-          "rank": 38,
-          "name": "Window Shopper",
-          "artist": "50 Cent",
-          "plays": 3,
-          "was": 32,
-          "cover": "https://i.scdn.co/image/ab67616d00001e024a3de788d0aecc7c9b06cfc8"
-        },
-        {
-          "rank": 39,
-          "name": "Project Baby 2: All Grown Up",
-          "artist": "Kodak Black",
-          "plays": 3,
-          "was": 12,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02583ce93dc89d84218f233ea7"
-        },
-        {
-          "rank": 40,
-          "name": "Temps mort",
-          "artist": "Booba",
-          "plays": 2,
-          "was": 24,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02de667b23df8eda37dcb6bd96"
-        },
-        {
-          "rank": 41,
-          "name": "Mama Said",
-          "artist": "Lenny Kravitz",
-          "plays": 2,
-          "new": true,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02bfc19627a4a3a604c0a195e5"
-        },
-        {
-          "rank": 42,
-          "name": "Dans ma paranoïa",
-          "artist": "Jul",
-          "plays": 2,
-          "new": true,
-          "cover": "https://i.scdn.co/image/ab67616d00001e0285d9fb2e7833cb239769c02d"
-        },
-        {
-          "rank": 43,
-          "name": "Chicken Talk",
-          "artist": "Gucci Mane",
-          "plays": 2,
-          "was": 44,
-          "cover": "https://i.scdn.co/image/ab67616d00001e028421d2b858fcbe20d23f71c9"
-        },
-        {
-          "rank": 44,
-          "name": "The State vs. Radric Davis (Deluxe)",
-          "artist": "Gucci Mane",
-          "plays": 2,
-          "was": 48,
-          "cover": "https://i.scdn.co/image/ab67616d00001e022329c198bf2331d1cc08c523"
-        },
-        {
-          "rank": 45,
-          "name": "The Recession",
-          "artist": "Jeezy",
-          "plays": 2,
-          "was": 40,
-          "cover": "https://i.scdn.co/image/ab67616d00001e027fa48d6a47a3a7ff235c8402"
-        },
-        {
-          "rank": 46,
           "name": "La machine",
           "artist": "Jul",
-          "plays": 2,
-          "was": 41,
+          "plays": 3,
+          "was": 46,
           "cover": "https://i.scdn.co/image/ab67616d00001e02e8bfa118111223daf1b7341b"
         },
         {
-          "rank": 47,
-          "name": "Get Rich Or Die Tryin'",
-          "artist": "50 Cent",
-          "plays": 2,
-          "was": 42,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02d843fabb75fef14010e30cae"
-        },
-        {
-          "rank": 48,
-          "name": "LONG.LIVE.A$AP (Deluxe Version)",
-          "artist": "A$AP Rocky",
-          "plays": 2,
-          "was": 43,
-          "cover": "https://i.scdn.co/image/ab67616d00001e022ae92030b51fb8135d694af9"
-        },
-        {
-          "rank": 49,
+          "rank": 31,
           "name": "HIGHJACK",
           "artist": "A$AP Rocky",
-          "plays": 2,
-          "was": 45,
+          "plays": 3,
+          "was": 49,
           "cover": "https://i.scdn.co/image/ab67616d00001e02588dda00d43cd9b2566de08f"
         },
         {
-          "rank": 50,
+          "rank": 32,
           "name": "WE DON'T TRUST YOU",
           "artist": "Future",
-          "plays": 2,
-          "was": 46,
+          "plays": 3,
+          "was": 50,
           "cover": "https://i.scdn.co/image/ab67616d00001e02cec3fc072352b5f4f637d9fa"
+        },
+        {
+          "rank": 33,
+          "name": "GUMMO",
+          "artist": "6ix9ine",
+          "plays": 3,
+          "was": 30,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02a48b3ad2c1bc2e1721be9fd6"
+        },
+        {
+          "rank": 34,
+          "name": "Off the Wall",
+          "artist": "Michael Jackson",
+          "plays": 3,
+          "was": 8,
+          "cover": "https://i.scdn.co/image/ab67616d00001e022b74bf21c7e4f56758610949"
+        },
+        {
+          "rank": 35,
+          "name": "Sure Feels Good: The Best Of Elvin Bishop",
+          "artist": "Elvin Bishop",
+          "plays": 3,
+          "was": 34,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02a54206560d96e227110290a1"
+        },
+        {
+          "rank": 36,
+          "name": "I NEVER LIKED YOU",
+          "artist": "Future",
+          "plays": 3,
+          "was": 35,
+          "cover": "https://i.scdn.co/image/ab67616d00001e021692599c8c0f98e470c68106"
+        },
+        {
+          "rank": 37,
+          "name": "Project Baby 2: All Grown Up",
+          "artist": "Kodak Black",
+          "plays": 3,
+          "was": 39,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02583ce93dc89d84218f233ea7"
+        },
+        {
+          "rank": 38,
+          "name": "Culture II",
+          "artist": "Migos",
+          "plays": 2,
+          "new": true,
+          "cover": "https://i.scdn.co/image/ab67616d00001e029c188c494d8bfaf895411890"
+        },
+        {
+          "rank": 39,
+          "name": "I Am Not A Human Being II (Deluxe)",
+          "artist": "Lil Wayne",
+          "plays": 2,
+          "new": true,
+          "cover": "https://i.scdn.co/image/ab67616d00001e0280c64a084164867806ea617a"
+        },
+        {
+          "rank": 40,
+          "name": "Oxymoron (Deluxe)",
+          "artist": "ScHoolboy Q",
+          "plays": 2,
+          "new": true,
+          "cover": "https://i.scdn.co/image/ab67616d00001e0236977e237a8f70ec6c990636"
+        },
+        {
+          "rank": 41,
+          "name": "The State vs. Radric Davis (Deluxe)",
+          "artist": "Gucci Mane",
+          "plays": 2,
+          "was": 44,
+          "cover": "https://i.scdn.co/image/ab67616d00001e022329c198bf2331d1cc08c523"
+        },
+        {
+          "rank": 42,
+          "name": "Back from the Dead",
+          "artist": "Chief Keef",
+          "plays": 2,
+          "new": true,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02d12aac85fdc8f9eadeadd3fb"
+        },
+        {
+          "rank": 43,
+          "name": "Dans ma paranoïa",
+          "artist": "Jul",
+          "plays": 2,
+          "was": 42,
+          "cover": "https://i.scdn.co/image/ab67616d00001e0285d9fb2e7833cb239769c02d"
+        },
+        {
+          "rank": 44,
+          "name": "Parfum quartier",
+          "artist": "Jul",
+          "plays": 2,
+          "new": true,
+          "cover": "https://i.scdn.co/image/ab67616d00001e0243c8b89de39bc66cf21c4674"
+        },
+        {
+          "rank": 45,
+          "name": "One of Wun",
+          "artist": "Gunna",
+          "plays": 2,
+          "was": 37,
+          "cover": "https://i.scdn.co/image/ab67616d00001e029a0cbe7c93bc691f48f356ed"
+        },
+        {
+          "rank": 46,
+          "name": "Greatest Hits",
+          "artist": "Ice Cube",
+          "plays": 2,
+          "new": true,
+          "cover": "https://i.scdn.co/image/ab67616d00001e0255af7e0cd246a50f8cd15194"
+        },
+        {
+          "rank": 47,
+          "name": "Alicante",
+          "artist": "Gambino",
+          "plays": 2,
+          "new": true,
+          "cover": "https://i.scdn.co/image/ab67616d00001e0226b07de3e2a219393451573f"
+        },
+        {
+          "rank": 48,
+          "name": "Temps mort",
+          "artist": "Booba",
+          "plays": 2,
+          "was": 40,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02de667b23df8eda37dcb6bd96"
+        },
+        {
+          "rank": 49,
+          "name": "Mama Said",
+          "artist": "Lenny Kravitz",
+          "plays": 2,
+          "was": 41,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02bfc19627a4a3a604c0a195e5"
+        },
+        {
+          "rank": 50,
+          "name": "Chicken Talk",
+          "artist": "Gucci Mane",
+          "plays": 2,
+          "was": 43,
+          "cover": "https://i.scdn.co/image/ab67616d00001e028421d2b858fcbe20d23f71c9"
         }
       ],
       "genres": []
@@ -1169,15 +1169,15 @@
     {
       "id": "6m",
       "label": "6 Months",
-      "from": "2026-05-25",
-      "to": "2026-11-22",
-      "plays": 5155,
-      "previousPlays": 5073,
+      "from": "2026-06-01",
+      "to": "2026-11-29",
+      "plays": 5096,
+      "previousPlays": 4981,
       "artists": [
         {
           "rank": 1,
           "name": "A$AP Rocky",
-          "plays": 439,
+          "plays": 441,
           "was": 1,
           "image": "https://i.scdn.co/image/ab67616100005174ad160b333f9a240f84aff7d7"
         },
@@ -1191,70 +1191,70 @@
         {
           "rank": 3,
           "name": "Prince",
-          "plays": 359,
+          "plays": 345,
           "was": 3,
           "image": "https://i.scdn.co/image/ab67616100005174adf109a73dae96653131b023"
         },
         {
           "rank": 4,
           "name": "Lil Wayne",
-          "plays": 295,
-          "was": 5,
+          "plays": 296,
+          "was": 4,
           "image": "https://i.scdn.co/image/ab67616100005174998010cd1075921b5faf16b2"
         },
         {
           "rank": 5,
-          "name": "Kodak Black",
-          "plays": 220,
-          "was": 4,
-          "image": "https://i.scdn.co/image/ab67616100005174cbca429e353792c21e52edae"
-        },
-        {
-          "rank": 6,
           "name": "Young Thug",
-          "plays": 219,
-          "was": 7,
+          "plays": 224,
+          "was": 6,
           "image": "https://i.scdn.co/image/ab676161000051749f2fb33940aac624dc5d100d"
         },
         {
-          "rank": 7,
+          "rank": 6,
           "name": "Freddie Gibbs",
-          "plays": 198,
-          "was": 6,
+          "plays": 183,
+          "was": 7,
           "image": "https://i.scdn.co/image/ab67616100005174499def7bd0369aa26a22273c"
         },
         {
+          "rank": 7,
+          "name": "Kodak Black",
+          "plays": 177,
+          "was": 5,
+          "image": "https://i.scdn.co/image/ab67616100005174cbca429e353792c21e52edae"
+        },
+        {
           "rank": 8,
-          "name": "Booba",
-          "plays": 161,
-          "was": 9,
-          "image": "https://i.scdn.co/image/ab6761610000517496b3ab10e89bad078d125c3a"
-        },
-        {
-          "rank": 9,
-          "name": "Michael Jackson",
-          "plays": 159,
-          "was": 13,
-          "image": "https://i.scdn.co/image/ab67616100005174997cc9a4aec335d46c9481fd"
-        },
-        {
-          "rank": 10,
           "name": "Earth, Wind & Fire",
-          "plays": 151,
-          "was": 11,
+          "plays": 170,
+          "was": 10,
           "image": "https://i.scdn.co/image/ab676161000051749722e16a886767adf1178f92"
         },
         {
-          "rank": 11,
-          "name": "Future",
-          "plays": 139,
+          "rank": 9,
+          "name": "Booba",
+          "plays": 161,
           "was": 8,
-          "image": "https://i.scdn.co/image/ab676161000051742c472c891062acb4f3068583"
+          "image": "https://i.scdn.co/image/ab6761610000517496b3ab10e89bad078d125c3a"
+        },
+        {
+          "rank": 10,
+          "name": "Michael Jackson",
+          "plays": 156,
+          "was": 9,
+          "image": "https://i.scdn.co/image/ab67616100005174997cc9a4aec335d46c9481fd"
+        },
+        {
+          "rank": 11,
+          "name": "50 Cent",
+          "plays": 145,
+          "was": 14,
+          "image": "https://i.scdn.co/image/963d01f8d5bf15d44b493c3b83e2694f029e3b45"
         },
         {
           "rank": 12,
           "name": "Jul",
-          "plays": 133,
+          "plays": 138,
           "was": 12,
           "image": "https://i.scdn.co/image/ab67616100005174aa70253f73793a0ff061069e"
         },
@@ -1262,260 +1262,260 @@
           "rank": 13,
           "name": "Jimi Hendrix",
           "plays": 132,
-          "was": 10,
+          "was": 13,
           "image": "https://i.scdn.co/image/ab6761610000517490c8b988fa6e6b40e0d0bf81"
         },
         {
           "rank": 14,
-          "name": "50 Cent",
-          "plays": 126,
-          "was": 14,
-          "image": "https://i.scdn.co/image/963d01f8d5bf15d44b493c3b83e2694f029e3b45"
+          "name": "Future",
+          "plays": 120,
+          "was": 11,
+          "image": "https://i.scdn.co/image/ab676161000051742c472c891062acb4f3068583"
         },
         {
           "rank": 15,
-          "name": "SahBabii",
-          "plays": 95,
-          "was": 15,
-          "image": "https://i.scdn.co/image/ab676161000051746a379e26fd4999a0b9bc9baa"
-        },
-        {
-          "rank": 16,
           "name": "DMX",
-          "plays": 93,
+          "plays": 94,
           "was": 16,
           "image": "https://i.scdn.co/image/ab67616100005174cb1663ad23538120ad7a20c3"
         },
         {
-          "rank": 17,
-          "name": "Dr. Dre",
-          "plays": 86,
-          "was": 17,
-          "image": "https://i.scdn.co/image/ab6772690000dd22250b3af4b06e1fcf538d398b"
+          "rank": 16,
+          "name": "SahBabii",
+          "plays": 83,
+          "was": 15,
+          "image": "https://i.scdn.co/image/ab676161000051746a379e26fd4999a0b9bc9baa"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "name": "2Pac",
-          "plays": 85,
+          "plays": 78,
           "was": 18,
           "image": "https://i.scdn.co/image/ab676161000051747f5cc432c9c109248ebec1ac"
         },
         {
-          "rank": 19,
+          "rank": 18,
           "name": "Project Pat",
           "plays": 75,
           "was": 19,
           "image": "https://i.scdn.co/image/ab67616100005174149da8d8ca89a80f86eda706"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "name": "YoungBoy Never Broke Again",
           "plays": 68,
           "was": 20,
           "image": "https://i.scdn.co/image/ab67616100005174776e469c846c205685141317"
         },
         {
-          "rank": 21,
+          "rank": 20,
           "name": "Chief Keef",
-          "plays": 64,
+          "plays": 65,
           "was": 21,
           "image": "https://i.scdn.co/image/ab67616100005174e816aaf5f96c04fdfa8fadc7"
         },
         {
-          "rank": 22,
+          "rank": 21,
           "name": "Gucci Mane",
-          "plays": 61,
-          "was": 23,
+          "plays": 62,
+          "was": 22,
           "image": "https://i.scdn.co/image/ab67616100005174b9b77f64bd278ffde2c94428"
         },
         {
-          "rank": 23,
+          "rank": 22,
           "name": "Travis Scott",
           "plays": 61,
-          "was": 22,
+          "was": 23,
           "image": "https://i.scdn.co/image/ab6761610000517419c2790744c792d05570bb71"
         },
         {
-          "rank": 24,
+          "rank": 23,
           "name": "Gunna",
-          "plays": 59,
+          "plays": 60,
           "was": 24,
           "image": "https://i.scdn.co/image/ab67616100005174b99bd0e431142f2919a58276"
         },
         {
-          "rank": 25,
+          "rank": 24,
           "name": "Migos",
-          "plays": 56,
+          "plays": 58,
           "was": 25,
           "image": "https://i.scdn.co/image/ab67616100005174f4593f7b778219838d858c34"
         },
         {
+          "rank": 25,
+          "name": "Doc Gynéco",
+          "plays": 56,
+          "was": 45,
+          "image": "https://i.scdn.co/image/ab67616100005174b014833535144c20f64ae1ed"
+        },
+        {
           "rank": 26,
-          "name": "JAŸ-Z",
-          "plays": 53,
-          "was": 28,
-          "image": "https://i.scdn.co/image/ab6761610000517473de139b5475bf01f2bff759"
+          "name": "Dr. Dre",
+          "plays": 55,
+          "was": 17,
+          "image": "https://i.scdn.co/image/ab6772690000dd22250b3af4b06e1fcf538d398b"
         },
         {
           "rank": 27,
-          "name": "Lil Baby",
-          "plays": 52,
-          "was": 29,
-          "image": "https://i.scdn.co/image/ab67616100005174345f9be864ad543c7597936e"
+          "name": "JAŸ-Z",
+          "plays": 53,
+          "was": 26,
+          "image": "https://i.scdn.co/image/ab6761610000517473de139b5475bf01f2bff759"
         },
         {
           "rank": 28,
-          "name": "21 Savage",
+          "name": "Lil Baby",
           "plays": 52,
-          "was": 26,
-          "image": "https://i.scdn.co/image/ab676161000051744f8f76117470957c0e81e5b2"
+          "was": 27,
+          "image": "https://i.scdn.co/image/ab67616100005174345f9be864ad543c7597936e"
         },
         {
           "rank": 29,
-          "name": "Snoop Dogg",
-          "plays": 51,
-          "was": 27,
-          "image": "https://i.scdn.co/image/ab67616100005174c19a88576ebe6fcbb325c297"
+          "name": "21 Savage",
+          "plays": 52,
+          "was": 28,
+          "image": "https://i.scdn.co/image/ab676161000051744f8f76117470957c0e81e5b2"
         },
         {
           "rank": 30,
-          "name": "Pink Floyd",
-          "plays": 47,
-          "was": 31,
-          "image": "https://i.scdn.co/image/ab67616100005174c424aa2c2ffe2c2a1b1f4837"
+          "name": "Snoop Dogg",
+          "plays": 51,
+          "was": 29,
+          "image": "https://i.scdn.co/image/ab67616100005174c19a88576ebe6fcbb325c297"
         },
         {
           "rank": 31,
           "name": "Marvin Gaye",
           "plays": 39,
-          "was": 48,
+          "was": 31,
           "image": "https://i.scdn.co/image/f69e669cd95c6008c6220fd060982ff9516ed636"
         },
         {
           "rank": 32,
           "name": "Rage Against The Machine",
           "plays": 39,
-          "was": 33,
+          "was": 32,
           "image": "https://i.scdn.co/image/ab67616100005174da4bd2b213cae330e2a4a901"
         },
         {
           "rank": 33,
-          "name": "Joey Bada$$",
-          "plays": 35,
+          "name": "Pink Floyd",
+          "plays": 37,
           "was": 30,
-          "image": "https://i.scdn.co/image/ab67616100005174ae01fe0d10cd8ebb4707c461"
+          "image": "https://i.scdn.co/image/ab67616100005174c424aa2c2ffe2c2a1b1f4837"
         },
         {
           "rank": 34,
           "name": "Three 6 Mafia",
-          "plays": 30,
-          "was": 36,
+          "plays": 31,
+          "was": 34,
           "image": "https://i.scdn.co/image/ab67616100005174697a2395da5148557c36af55"
         },
         {
           "rank": 35,
-          "name": "Pusha T",
-          "plays": 28,
-          "was": 37,
-          "image": "https://i.scdn.co/image/ab67616100005174c5b88a3924d8318f25f20594"
+          "name": "Max B",
+          "plays": 30,
+          "was": 39,
+          "image": "https://i.scdn.co/image/ab67616100005174d506af2354c75870a686bbcf"
         },
         {
           "rank": 36,
-          "name": "Playboi Carti",
-          "plays": 26,
-          "was": 32,
-          "image": "https://i.scdn.co/image/ab67616100005174ba50ca67ffc3097f6ea1710a"
+          "name": "Pusha T",
+          "plays": 28,
+          "was": 35,
+          "image": "https://i.scdn.co/image/ab67616100005174c5b88a3924d8318f25f20594"
         },
         {
           "rank": 37,
-          "name": "Bruno Mars",
-          "plays": 25,
-          "was": 35,
-          "image": "https://i.scdn.co/image/ab67616100005174c7688aad1bf03986934d7e26"
+          "name": "Playboi Carti",
+          "plays": 26,
+          "was": 36,
+          "image": "https://i.scdn.co/image/ab67616100005174ba50ca67ffc3097f6ea1710a"
         },
         {
           "rank": 38,
+          "name": "Bruno Mars",
+          "plays": 25,
+          "was": 37,
+          "image": "https://i.scdn.co/image/ab67616100005174c7688aad1bf03986934d7e26"
+        },
+        {
+          "rank": 39,
           "name": "Kanye West",
-          "plays": 23,
+          "plays": 24,
           "was": 38,
           "image": "https://i.scdn.co/image/ab676161000051746e835a500e791bf9c27a422a"
         },
         {
-          "rank": 39,
-          "name": "Max B",
-          "plays": 22,
-          "was": 34,
-          "image": "https://i.scdn.co/image/ab67616100005174d506af2354c75870a686bbcf"
-        },
-        {
           "rank": 40,
-          "name": "Huncho Jack",
-          "plays": 20,
-          "was": 45,
-          "image": "https://i.scdn.co/image/ab67616d00001e02631973893e94d01cfcdf0e5e"
+          "name": "A$AP Mob",
+          "plays": 24,
+          "new": true,
+          "image": "https://i.scdn.co/image/ab67616100005174566918b7180f8965defe862e"
         },
         {
           "rank": 41,
-          "name": "The Notorious B.I.G.",
+          "name": "Huncho Jack",
           "plays": 20,
-          "was": 42,
-          "image": "https://i.scdn.co/image/9bb42de208edcb69653a8e7951fa93b13f598cdd"
+          "was": 40,
+          "image": "https://i.scdn.co/image/ab67616d00001e02631973893e94d01cfcdf0e5e"
         },
         {
           "rank": 42,
-          "name": "Daft Punk",
-          "plays": 19,
-          "was": 46,
-          "image": "https://i.scdn.co/image/ab67616100005174d3aa7cc0e419b6c459b08e8e"
+          "name": "The Notorious B.I.G.",
+          "plays": 20,
+          "was": 41,
+          "image": "https://i.scdn.co/image/9bb42de208edcb69653a8e7951fa93b13f598cdd"
         },
         {
           "rank": 43,
-          "name": "Kendrick Lamar",
-          "plays": 19,
-          "was": 39,
-          "image": "https://i.scdn.co/image/ab6761610000517439ba6dcd4355c03de0b50918"
-        },
-        {
-          "rank": 44,
-          "name": "Outkast",
-          "plays": 19,
-          "was": 40,
-          "image": "https://i.scdn.co/image/ab676161000051740cb3f95b9f8f7337e135a925"
-        },
-        {
-          "rank": 45,
-          "name": "Doc Gynéco",
-          "plays": 19,
-          "was": 43,
-          "image": "https://i.scdn.co/image/ab67616100005174b014833535144c20f64ae1ed"
-        },
-        {
-          "rank": 46,
           "name": "ScHoolboy Q",
-          "plays": 18,
-          "was": 49,
+          "plays": 19,
+          "was": 46,
           "image": "https://i.scdn.co/image/ab67616100005174a59f2f483877c8d0142f71f3"
         },
         {
-          "rank": 47,
-          "name": "SCH",
-          "plays": 18,
+          "rank": 44,
+          "name": "Daft Punk",
+          "plays": 19,
+          "was": 42,
+          "image": "https://i.scdn.co/image/ab67616100005174d3aa7cc0e419b6c459b08e8e"
+        },
+        {
+          "rank": 45,
+          "name": "Kendrick Lamar",
+          "plays": 19,
+          "was": 43,
+          "image": "https://i.scdn.co/image/ab6761610000517439ba6dcd4355c03de0b50918"
+        },
+        {
+          "rank": 46,
+          "name": "Outkast",
+          "plays": 19,
           "was": 44,
-          "image": "https://i.scdn.co/image/ab676161000051742c06271ec25307c00c85f964"
+          "image": "https://i.scdn.co/image/ab676161000051740cb3f95b9f8f7337e135a925"
+        },
+        {
+          "rank": 47,
+          "name": "F.L.Y. (Fast Life Yungstaz)",
+          "plays": 18,
+          "was": 49,
+          "image": "https://i.scdn.co/image/ab676161000051743143469eb5154b0f0e4cf415"
         },
         {
           "rank": 48,
-          "name": "The Game",
+          "name": "SCH",
           "plays": 18,
-          "was": 41,
-          "image": "https://i.scdn.co/image/ab67616100005174a657aa5506945d264e147244"
+          "was": 47,
+          "image": "https://i.scdn.co/image/ab676161000051742c06271ec25307c00c85f964"
         },
         {
           "rank": 49,
-          "name": "F.L.Y. (Fast Life Yungstaz)",
-          "plays": 17,
-          "was": 47,
-          "image": "https://i.scdn.co/image/ab676161000051743143469eb5154b0f0e4cf415"
+          "name": "The Game",
+          "plays": 18,
+          "was": 48,
+          "image": "https://i.scdn.co/image/ab67616100005174a657aa5506945d264e147244"
         },
         {
           "rank": 50,
@@ -1539,7 +1539,7 @@
           "name": "Swing My Door",
           "artist": "Gucci Mane",
           "plays": 30,
-          "was": 4,
+          "was": 2,
           "cover": "https://i.scdn.co/image/ab67616d00001e028421d2b858fcbe20d23f71c9"
         },
         {
@@ -1552,26 +1552,26 @@
         },
         {
           "rank": 4,
-          "name": "Transportin'",
-          "artist": "Kodak Black",
-          "plays": 29,
-          "was": 2,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02583ce93dc89d84218f233ea7"
+          "name": "Parfum quartier",
+          "artist": "Jul",
+          "plays": 28,
+          "was": 5,
+          "cover": "https://i.scdn.co/image/ab67616d00001e0243c8b89de39bc66cf21c4674"
         },
         {
           "rank": 5,
-          "name": "Parfum quartier",
-          "artist": "Jul",
+          "name": "Transportin'",
+          "artist": "Kodak Black",
           "plays": 26,
-          "was": 7,
-          "cover": "https://i.scdn.co/image/ab67616d00001e0243c8b89de39bc66cf21c4674"
+          "was": 4,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02583ce93dc89d84218f233ea7"
         },
         {
           "rank": 6,
           "name": "Temps mort",
           "artist": "Booba",
           "plays": 25,
-          "was": 9,
+          "was": 6,
           "cover": "https://i.scdn.co/image/ab67616d00001e02de667b23df8eda37dcb6bd96"
         },
         {
@@ -1579,7 +1579,7 @@
           "name": "Mr. Brownstone",
           "artist": "Guns N' Roses",
           "plays": 25,
-          "was": 5,
+          "was": 7,
           "cover": "https://i.scdn.co/image/ab67616d00001e0221ebf49b3292c3f0f575f0f5"
         },
         {
@@ -1587,7 +1587,7 @@
           "name": "Nightrain",
           "artist": "Guns N' Roses",
           "plays": 25,
-          "was": 6,
+          "was": 8,
           "cover": "https://i.scdn.co/image/ab67616d00001e0221ebf49b3292c3f0f575f0f5"
         },
         {
@@ -1595,7 +1595,7 @@
           "name": "November Rain",
           "artist": "Guns N' Roses",
           "plays": 25,
-          "was": 10,
+          "was": 9,
           "cover": "https://i.scdn.co/image/ab67616d00001e02e44963b8bb127552ac761873"
         },
         {
@@ -1603,24 +1603,24 @@
           "name": "Make No Sense",
           "artist": "YoungBoy Never Broke Again",
           "plays": 25,
-          "was": 11,
+          "was": 10,
           "cover": "https://i.scdn.co/image/ab67616d00001e024a92eb0e4fcbe2fb6e1208e5"
         },
         {
           "rank": 11,
-          "name": "Sum 2 Prove",
-          "artist": "Lil Baby",
+          "name": "J'oublie tout",
+          "artist": "Jul",
           "plays": 24,
           "was": 12,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02f46a9ad551acbdab8f72fd89"
+          "cover": "https://i.scdn.co/image/ab67616d00001e0285d9fb2e7833cb239769c02d"
         },
         {
           "rank": 12,
-          "name": "J'oublie tout",
-          "artist": "Jul",
-          "plays": 23,
-          "was": 19,
-          "cover": "https://i.scdn.co/image/ab67616d00001e0285d9fb2e7833cb239769c02d"
+          "name": "Sum 2 Prove",
+          "artist": "Lil Baby",
+          "plays": 24,
+          "was": 11,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02f46a9ad551acbdab8f72fd89"
         },
         {
           "rank": 13,
@@ -1675,256 +1675,256 @@
           "name": "Don't Cry (Original)",
           "artist": "Guns N' Roses",
           "plays": 21,
-          "was": 21,
+          "was": 19,
           "cover": "https://i.scdn.co/image/ab67616d00001e02e44963b8bb127552ac761873"
         },
         {
           "rank": 20,
-          "name": "Chicago",
-          "artist": "Michael Jackson",
-          "plays": 19,
-          "was": 29,
-          "cover": "https://i.scdn.co/image/ab67616d00001e0235f36cb686b0d5a12ab3a9f0"
-        },
-        {
-          "rank": 21,
-          "name": "Peso",
-          "artist": "A$AP Rocky",
-          "plays": 19,
-          "was": 25,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02c8ced8a4d6b6b61eb592f3dd"
-        },
-        {
-          "rank": 22,
           "name": "Italia",
           "artist": "Jul",
-          "plays": 19,
+          "plays": 20,
           "was": 22,
           "cover": "https://i.scdn.co/image/ab67616d00001e02e8bfa118111223daf1b7341b"
         },
         {
-          "rank": 23,
+          "rank": 21,
           "name": "one of wun",
           "artist": "Gunna",
-          "plays": 19,
+          "plays": 20,
           "was": 23,
           "cover": "https://i.scdn.co/image/ab67616d00001e029a0cbe7c93bc691f48f356ed"
         },
         {
-          "rank": 24,
-          "name": "Baby",
-          "artist": "Prince",
+          "rank": 22,
+          "name": "Lemonade",
+          "artist": "Gucci Mane",
           "plays": 19,
-          "was": 27,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02ae0e62cc351978ad5203fcfa"
+          "was": 26,
+          "cover": "https://i.scdn.co/image/ab67616d00001e022329c198bf2331d1cc08c523"
+        },
+        {
+          "rank": 23,
+          "name": "Chicago",
+          "artist": "Michael Jackson",
+          "plays": 19,
+          "was": 20,
+          "cover": "https://i.scdn.co/image/ab67616d00001e0235f36cb686b0d5a12ab3a9f0"
+        },
+        {
+          "rank": 24,
+          "name": "Peso",
+          "artist": "A$AP Rocky",
+          "plays": 19,
+          "was": 21,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02c8ced8a4d6b6b61eb592f3dd"
         },
         {
           "rank": 25,
-          "name": "Soft and Wet",
+          "name": "Baby",
           "artist": "Prince",
           "plays": 19,
-          "was": 28,
+          "was": 24,
           "cover": "https://i.scdn.co/image/ab67616d00001e02ae0e62cc351978ad5203fcfa"
         },
         {
           "rank": 26,
-          "name": "Lemonade",
-          "artist": "Gucci Mane",
-          "plays": 18,
-          "was": 33,
-          "cover": "https://i.scdn.co/image/ab67616d00001e022329c198bf2331d1cc08c523"
+          "name": "Soft and Wet",
+          "artist": "Prince",
+          "plays": 19,
+          "was": 25,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02ae0e62cc351978ad5203fcfa"
         },
         {
           "rank": 27,
-          "name": "You're Crazy",
-          "artist": "Guns N' Roses",
-          "plays": 18,
-          "was": 24,
-          "cover": "https://i.scdn.co/image/ab67616d00001e0221ebf49b3292c3f0f575f0f5"
-        },
-        {
-          "rank": 28,
-          "name": "Just as Long as We're Together",
-          "artist": "Prince",
-          "plays": 18,
-          "was": 31,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02ae0e62cc351978ad5203fcfa"
-        },
-        {
-          "rank": 29,
-          "name": "For You",
-          "artist": "Prince",
-          "plays": 18,
-          "was": 32,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02ae0e62cc351978ad5203fcfa"
-        },
-        {
-          "rank": 30,
-          "name": "Indépendants",
-          "artist": "Booba",
-          "plays": 17,
-          "was": 49,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02de667b23df8eda37dcb6bd96"
-        },
-        {
-          "rank": 31,
           "name": "Man Of The Year",
           "artist": "ScHoolboy Q",
-          "plays": 17,
-          "was": 50,
+          "plays": 18,
+          "was": 31,
           "cover": "https://i.scdn.co/image/ab67616d00001e0236977e237a8f70ec6c990636"
         },
         {
-          "rank": 32,
-          "name": "Purple Rain",
-          "artist": "Prince",
-          "plays": 17,
-          "was": 43,
-          "cover": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782"
-        },
-        {
-          "rank": 33,
-          "name": "Baby I'm a Star",
-          "artist": "Prince",
-          "plays": 17,
-          "was": 44,
-          "cover": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782"
-        },
-        {
-          "rank": 34,
+          "rank": 28,
           "name": "Swag Surfin'",
           "artist": "F.L.Y. (Fast Life Yungstaz)",
-          "plays": 17,
+          "plays": 18,
           "was": 34,
           "cover": "https://i.scdn.co/image/ab67616d00001e0257245fdfe84f0ac5f8c10bdc"
         },
         {
-          "rank": 35,
-          "name": "Anything Goes",
+          "rank": 29,
+          "name": "You're Crazy",
           "artist": "Guns N' Roses",
-          "plays": 17,
-          "was": 30,
+          "plays": 18,
+          "was": 27,
           "cover": "https://i.scdn.co/image/ab67616d00001e0221ebf49b3292c3f0f575f0f5"
         },
         {
-          "rank": 36,
-          "name": "2 Of Amerikaz Most Wanted (ft. Snoop Doggy Dogg)",
-          "artist": "2Pac",
-          "plays": 17,
-          "was": 38,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02073aebff28f79959d2543596"
-        },
-        {
-          "rank": 37,
-          "name": "My Love Is Forever",
+          "rank": 30,
+          "name": "Just as Long as We're Together",
           "artist": "Prince",
-          "plays": 17,
-          "was": 39,
+          "plays": 18,
+          "was": 28,
           "cover": "https://i.scdn.co/image/ab67616d00001e02ae0e62cc351978ad5203fcfa"
         },
         {
-          "rank": 38,
-          "name": "In Love",
+          "rank": 31,
+          "name": "For You",
           "artist": "Prince",
-          "plays": 17,
-          "was": 40,
+          "plays": 18,
+          "was": 29,
           "cover": "https://i.scdn.co/image/ab67616d00001e02ae0e62cc351978ad5203fcfa"
         },
         {
-          "rank": 39,
-          "name": "Kiss",
-          "artist": "Prince",
-          "plays": 16,
-          "new": true,
-          "cover": "https://i.scdn.co/image/ab67616d00001e0223cc0f0a925845a3de4aca38"
-        },
-        {
-          "rank": 40,
-          "name": "Life Goes On",
-          "artist": "Lil Baby",
-          "plays": 16,
-          "was": 41,
-          "cover": "https://i.scdn.co/image/ab67616d00001e026cab41f8c84d6164976400d4"
-        },
-        {
-          "rank": 41,
-          "name": "Stay Fly",
-          "artist": "Three 6 Mafia",
-          "plays": 16,
-          "was": 42,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02f52c28f42318cdfe7718e32a"
-        },
-        {
-          "rank": 42,
-          "name": "Ecoute bien",
+          "rank": 32,
+          "name": "Indépendants",
           "artist": "Booba",
-          "plays": 16,
-          "was": 48,
+          "plays": 17,
+          "was": 30,
           "cover": "https://i.scdn.co/image/ab67616d00001e02de667b23df8eda37dcb6bd96"
         },
         {
-          "rank": 43,
-          "name": "Rocket Queen",
+          "rank": 33,
+          "name": "Anything Goes",
           "artist": "Guns N' Roses",
-          "plays": 16,
-          "was": 37,
+          "plays": 17,
+          "was": 35,
           "cover": "https://i.scdn.co/image/ab67616d00001e0221ebf49b3292c3f0f575f0f5"
         },
         {
-          "rank": 44,
+          "rank": 34,
+          "name": "2 Of Amerikaz Most Wanted (ft. Snoop Doggy Dogg)",
+          "artist": "2Pac",
+          "plays": 17,
+          "was": 36,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02073aebff28f79959d2543596"
+        },
+        {
+          "rank": 35,
+          "name": "My Love Is Forever",
+          "artist": "Prince",
+          "plays": 17,
+          "was": 37,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02ae0e62cc351978ad5203fcfa"
+        },
+        {
+          "rank": 36,
+          "name": "In Love",
+          "artist": "Prince",
+          "plays": 17,
+          "was": 38,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02ae0e62cc351978ad5203fcfa"
+        },
+        {
+          "rank": 37,
+          "name": "Kiss",
+          "artist": "Prince",
+          "plays": 16,
+          "was": 39,
+          "cover": "https://i.scdn.co/image/ab67616d00001e0223cc0f0a925845a3de4aca38"
+        },
+        {
+          "rank": 38,
+          "name": "Life Goes On",
+          "artist": "Lil Baby",
+          "plays": 16,
+          "was": 40,
+          "cover": "https://i.scdn.co/image/ab67616d00001e026cab41f8c84d6164976400d4"
+        },
+        {
+          "rank": 39,
+          "name": "Stay Fly",
+          "artist": "Three 6 Mafia",
+          "plays": 16,
+          "was": 41,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02f52c28f42318cdfe7718e32a"
+        },
+        {
+          "rank": 40,
+          "name": "Ecoute bien",
+          "artist": "Booba",
+          "plays": 16,
+          "was": 42,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02de667b23df8eda37dcb6bd96"
+        },
+        {
+          "rank": 41,
+          "name": "Rocket Queen",
+          "artist": "Guns N' Roses",
+          "plays": 16,
+          "was": 43,
+          "cover": "https://i.scdn.co/image/ab67616d00001e0221ebf49b3292c3f0f575f0f5"
+        },
+        {
+          "rank": 42,
           "name": "So Blue",
           "artist": "Prince",
           "plays": 16,
-          "new": true,
+          "was": 44,
           "cover": "https://i.scdn.co/image/ab67616d00001e02ae0e62cc351978ad5203fcfa"
         },
         {
-          "rank": 45,
+          "rank": 43,
           "name": "Crazy You",
           "artist": "Prince",
           "plays": 16,
-          "new": true,
+          "was": 45,
           "cover": "https://i.scdn.co/image/ab67616d00001e02ae0e62cc351978ad5203fcfa"
         },
         {
-          "rank": 46,
-          "name": "GUMMO",
-          "artist": "6ix9ine",
+          "rank": 44,
+          "name": "Mais qu'est-ce qu'on s'en bat les couilles !",
+          "artist": "Jul",
           "plays": 15,
           "new": true,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02a48b3ad2c1bc2e1721be9fd6"
+          "cover": "https://i.scdn.co/image/ab67616d00001e029bc3e80d5e9fb9bde9df0e71"
+        },
+        {
+          "rank": 45,
+          "name": "Boogie Wonderland (with The Emotions)",
+          "artist": "Earth, Wind & Fire",
+          "plays": 15,
+          "new": true,
+          "cover": "https://i.scdn.co/image/ab67616d00001e028b2238ebc2b233ba73b8c4ca"
+        },
+        {
+          "rank": 46,
+          "name": "In the Stone",
+          "artist": "Earth, Wind & Fire",
+          "plays": 15,
+          "new": true,
+          "cover": "https://i.scdn.co/image/ab67616d00001e028b2238ebc2b233ba73b8c4ca"
         },
         {
           "rank": 47,
-          "name": "How It Was (feat. Future)",
-          "artist": "DJ ESCO",
+          "name": "GUMMO",
+          "artist": "6ix9ine",
           "plays": 15,
-          "new": true,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02bb968dd661c5d00566f39548"
+          "was": 46,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02a48b3ad2c1bc2e1721be9fd6"
         },
         {
           "rank": 48,
-          "name": "Shine",
-          "artist": "Lil Wayne",
+          "name": "Purple Rain",
+          "artist": "Prince",
           "plays": 15,
-          "new": true,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02ea9e90d7c19bca1837cd48ae"
+          "was": 32,
+          "cover": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782"
         },
         {
           "rank": 49,
-          "name": "Let's Go Crazy",
-          "artist": "Prince",
+          "name": "How It Was (feat. Future)",
+          "artist": "DJ ESCO",
           "plays": 15,
-          "new": true,
-          "cover": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782"
+          "was": 47,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02bb968dd661c5d00566f39548"
         },
         {
           "rank": 50,
-          "name": "When Doves Cry",
-          "artist": "Prince",
+          "name": "Shine",
+          "artist": "Lil Wayne",
           "plays": 15,
-          "new": true,
-          "cover": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782"
+          "was": 48,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02ea9e90d7c19bca1837cd48ae"
         }
       ],
       "albums": [
@@ -1933,15 +1933,15 @@
           "name": "Appetite For Destruction",
           "artist": "Guns N' Roses",
           "plays": 260,
-          "was": 2,
+          "was": 1,
           "cover": "https://i.scdn.co/image/ab67616d00001e0221ebf49b3292c3f0f575f0f5"
         },
         {
           "rank": 2,
           "name": "Project Baby 2: All Grown Up",
           "artist": "Kodak Black",
-          "plays": 220,
-          "was": 1,
+          "plays": 177,
+          "was": 2,
           "cover": "https://i.scdn.co/image/ab67616d00001e02583ce93dc89d84218f233ea7"
         },
         {
@@ -1965,27 +1965,19 @@
           "name": "LIVE.LOVE.A$AP",
           "artist": "A$AP Rocky",
           "plays": 140,
-          "was": 6,
+          "was": 5,
           "cover": "https://i.scdn.co/image/ab67616d00001e02c8ced8a4d6b6b61eb592f3dd"
         },
         {
           "rank": 6,
-          "name": "Purple Rain",
-          "artist": "Prince",
-          "plays": 126,
-          "was": 7,
-          "cover": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782"
+          "name": "Get Rich Or Die Tryin'",
+          "artist": "50 Cent",
+          "plays": 129,
+          "was": 10,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02d843fabb75fef14010e30cae"
         },
         {
           "rank": 7,
-          "name": "Alfredo 2",
-          "artist": "Freddie Gibbs",
-          "plays": 124,
-          "was": 5,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02e098f51a1a2ebb827dc6099a"
-        },
-        {
-          "rank": 8,
           "name": "Tha Carter II",
           "artist": "Lil Wayne",
           "plays": 122,
@@ -1993,7 +1985,7 @@
           "cover": "https://i.scdn.co/image/ab67616d00001e022d1dcd542a31bb7c751cff28"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "name": "Use Your Illusion I",
           "artist": "Guns N' Roses",
           "plays": 120,
@@ -2001,39 +1993,39 @@
           "cover": "https://i.scdn.co/image/ab67616d00001e02e44963b8bb127552ac761873"
         },
         {
+          "rank": 9,
+          "name": "I Am",
+          "artist": "Earth, Wind & Fire",
+          "plays": 113,
+          "was": 11,
+          "cover": "https://i.scdn.co/image/ab67616d00001e028b2238ebc2b233ba73b8c4ca"
+        },
+        {
           "rank": 10,
-          "name": "Get Rich Or Die Tryin'",
-          "artist": "50 Cent",
-          "plays": 110,
-          "was": 10,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02d843fabb75fef14010e30cae"
+          "name": "Purple Rain",
+          "artist": "Prince",
+          "plays": 112,
+          "was": 6,
+          "cover": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782"
         },
         {
           "rank": 11,
-          "name": "I Am",
-          "artist": "Earth, Wind & Fire",
-          "plays": 103,
-          "was": 12,
-          "cover": "https://i.scdn.co/image/ab67616d00001e028b2238ebc2b233ba73b8c4ca"
+          "name": "Alfredo 2",
+          "artist": "Freddie Gibbs",
+          "plays": 109,
+          "was": 7,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02e098f51a1a2ebb827dc6099a"
         },
         {
           "rank": 12,
           "name": "Are You Experienced",
           "artist": "Jimi Hendrix",
           "plays": 101,
-          "was": 13,
+          "was": 12,
           "cover": "https://i.scdn.co/image/ab67616d00001e02c9adfbd773852e286faed040"
         },
         {
           "rank": 13,
-          "name": "Squidtastic",
-          "artist": "SahBabii",
-          "plays": 95,
-          "was": 11,
-          "cover": "https://i.scdn.co/image/ab67616d00001e023f202bc34780e1f6e760c285"
-        },
-        {
-          "rank": 14,
           "name": "It's Dark And Hell Is Hot",
           "artist": "DMX",
           "plays": 89,
@@ -2041,7 +2033,7 @@
           "cover": "https://i.scdn.co/image/ab67616d00001e0211658b970e0518be491871df"
         },
         {
-          "rank": 15,
+          "rank": 14,
           "name": "AT.LONG.LAST.A$AP",
           "artist": "A$AP Rocky",
           "plays": 85,
@@ -2049,11 +2041,19 @@
           "cover": "https://i.scdn.co/image/ab67616d00001e0249efdc44d0733042f8b99d57"
         },
         {
+          "rank": 15,
+          "name": "Squidtastic",
+          "artist": "SahBabii",
+          "plays": 83,
+          "was": 13,
+          "cover": "https://i.scdn.co/image/ab67616d00001e023f202bc34780e1f6e760c285"
+        },
+        {
           "rank": 16,
           "name": "LONG.LIVE.A$AP (Deluxe Version)",
           "artist": "A$AP Rocky",
           "plays": 82,
-          "was": 17,
+          "was": 16,
           "cover": "https://i.scdn.co/image/ab67616d00001e022ae92030b51fb8135d694af9"
         },
         {
@@ -2061,7 +2061,7 @@
           "name": "Tha Carter",
           "artist": "Lil Wayne",
           "plays": 81,
-          "was": 18,
+          "was": 17,
           "cover": "https://i.scdn.co/image/ab67616d00001e0225d0b54bd30205d4ed2d5599"
         },
         {
@@ -2069,7 +2069,7 @@
           "name": "Parade - Music from the Motion Picture Under the Cherry Moon",
           "artist": "Prince",
           "plays": 78,
-          "was": 23,
+          "was": 18,
           "cover": "https://i.scdn.co/image/ab67616d00001e0223cc0f0a925845a3de4aca38"
         },
         {
@@ -2085,7 +2085,7 @@
           "name": "Alfredo",
           "artist": "Freddie Gibbs",
           "plays": 74,
-          "was": 16,
+          "was": 20,
           "cover": "https://i.scdn.co/image/ab67616d00001e0252c24049a16d59e98a638651"
         },
         {
@@ -2093,7 +2093,7 @@
           "name": "Don't Be Dumb",
           "artist": "A$AP Rocky",
           "plays": 74,
-          "was": 20,
+          "was": 21,
           "cover": "https://i.scdn.co/image/ab67616d00001e02be35d523672e13da3debc413"
         },
         {
@@ -2101,27 +2101,43 @@
           "name": "Tha Carter III",
           "artist": "Lil Wayne",
           "plays": 60,
-          "was": 21,
+          "was": 22,
           "cover": "https://i.scdn.co/image/ab67616d00001e0233ebdffaa447ff19ce9f24bb"
         },
         {
           "rank": 23,
-          "name": "Finally Rich",
-          "artist": "Chief Keef",
-          "plays": 55,
-          "was": 22,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02a76616abf60ce17491e95891"
+          "name": "Premiere consultation",
+          "artist": "Doc Gynéco",
+          "plays": 56,
+          "new": true,
+          "cover": "https://i.scdn.co/image/ab67616d00001e028d79dede1ba859b25532ca90"
         },
         {
           "rank": 24,
+          "name": "Raise!",
+          "artist": "Earth, Wind & Fire",
+          "plays": 55,
+          "was": 30,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02e691caf11b86a3729899a304"
+        },
+        {
+          "rank": 25,
+          "name": "Finally Rich",
+          "artist": "Chief Keef",
+          "plays": 55,
+          "was": 23,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02a76616abf60ce17491e95891"
+        },
+        {
+          "rank": 26,
           "name": "Slime Season",
           "artist": "Young Thug",
-          "plays": 53,
+          "plays": 54,
           "was": 24,
           "cover": "https://i.scdn.co/image/ab67616d00001e0270d17ff1637f906dfabdfea4"
         },
         {
-          "rank": 25,
+          "rank": 27,
           "name": "So Much Fun (Deluxe)",
           "artist": "Young Thug",
           "plays": 52,
@@ -2129,7 +2145,7 @@
           "cover": "https://i.scdn.co/image/ab67616d00001e02caca74e1aa8e32cd44bb5c8f"
         },
         {
-          "rank": 26,
+          "rank": 28,
           "name": "The Blueprint",
           "artist": "JAŸ-Z",
           "plays": 51,
@@ -2137,7 +2153,7 @@
           "cover": "https://i.scdn.co/image/ab67616d00001e021b3f6f34954118500ed3e7a7"
         },
         {
-          "rank": 27,
+          "rank": 29,
           "name": "Bad",
           "artist": "Michael Jackson",
           "plays": 50,
@@ -2145,59 +2161,43 @@
           "cover": "https://i.scdn.co/image/ab67616d00001e02eb2087dcd1eb61f833bdedff"
         },
         {
-          "rank": 28,
+          "rank": 30,
           "name": "56 Nights",
           "artist": "Future",
           "plays": 47,
-          "was": 32,
+          "was": 28,
           "cover": "https://i.scdn.co/image/ab67616d00001e02dc014d6cf51f0ff8bdd76764"
         },
         {
-          "rank": 29,
+          "rank": 31,
           "name": "Off the Wall",
           "artist": "Michael Jackson",
-          "plays": 47,
-          "was": 34,
+          "plays": 46,
+          "was": 29,
           "cover": "https://i.scdn.co/image/ab67616d00001e022b74bf21c7e4f56758610949"
         },
         {
-          "rank": 30,
-          "name": "Raise!",
-          "artist": "Earth, Wind & Fire",
-          "plays": 46,
-          "was": 50,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02e691caf11b86a3729899a304"
-        },
-        {
-          "rank": 31,
+          "rank": 32,
           "name": "Doggystyle",
           "artist": "Snoop Dogg",
           "plays": 46,
-          "was": 30,
+          "was": 31,
           "cover": "https://i.scdn.co/image/ab67616d00001e02733af86f8dea9692a3f59d29"
         },
         {
-          "rank": 32,
+          "rank": 33,
           "name": "So Much Fun",
           "artist": "Young Thug",
           "plays": 46,
-          "was": 31,
+          "was": 32,
           "cover": "https://i.scdn.co/image/ab67616d00001e02caca74e1aa8e32cd44bb5c8f"
-        },
-        {
-          "rank": 33,
-          "name": "2001",
-          "artist": "Dr. Dre",
-          "plays": 46,
-          "was": 28,
-          "cover": "https://i.scdn.co/image/ab67616d00001e029b19c107109de740bad72df5"
         },
         {
           "rank": 34,
           "name": "SAVAGE MODE II",
           "artist": "21 Savage",
           "plays": 43,
-          "was": 35,
+          "was": 34,
           "cover": "https://i.scdn.co/image/ab67616d00001e026a7e6ceda5e779fbb6ec1ba8"
         },
         {
@@ -2205,128 +2205,128 @@
           "name": "Until Death Call My Name",
           "artist": "YoungBoy Never Broke Again",
           "plays": 42,
-          "was": 37,
+          "was": 35,
           "cover": "https://i.scdn.co/image/ab67616d00001e0220f9c767b8624a234a578f21"
         },
         {
           "rank": 36,
-          "name": "The Chronic",
-          "artist": "Dr. Dre",
+          "name": "Slime Season 3",
+          "artist": "Young Thug",
           "plays": 40,
           "was": 39,
-          "cover": "https://i.scdn.co/image/ab67616d00001e029710731c9d7baec635f1bab1"
+          "cover": "https://i.scdn.co/image/ab67616d00001e02a875c3ec944b4f164ab5c350"
         },
         {
           "rank": 37,
-          "name": "Rage Against The Machine",
-          "artist": "Rage Against The Machine",
-          "plays": 39,
-          "was": 40,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02ee4644e12bef70636167c6bd"
+          "name": "2001",
+          "artist": "Dr. Dre",
+          "plays": 40,
+          "was": 33,
+          "cover": "https://i.scdn.co/image/ab67616d00001e029b19c107109de740bad72df5"
         },
         {
           "rank": 38,
-          "name": "What's Going On",
-          "artist": "Marvin Gaye",
-          "plays": 38,
-          "new": true,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02b36949bee43217351961ffbc"
+          "name": "Rage Against The Machine",
+          "artist": "Rage Against The Machine",
+          "plays": 39,
+          "was": 37,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02ee4644e12bef70636167c6bd"
         },
         {
           "rank": 39,
-          "name": "Slime Season 3",
-          "artist": "Young Thug",
+          "name": "What's Going On",
+          "artist": "Marvin Gaye",
           "plays": 38,
           "was": 38,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02a875c3ec944b4f164ab5c350"
+          "cover": "https://i.scdn.co/image/ab67616d00001e02b36949bee43217351961ffbc"
         },
         {
           "rank": 40,
           "name": "ASTROWORLD",
           "artist": "Travis Scott",
           "plays": 35,
-          "was": 42,
+          "was": 40,
           "cover": "https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32"
         },
         {
           "rank": 41,
-          "name": "1999",
-          "artist": "Joey Bada$$",
-          "plays": 35,
-          "was": 29,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02fcd3724fba954e6104e4530d"
-        },
-        {
-          "rank": 42,
           "name": "2Pacalypse Now",
           "artist": "2Pac",
           "plays": 32,
-          "was": 44,
+          "was": 42,
           "cover": "https://i.scdn.co/image/ab67616d00001e027e1888783100598328e20e9b"
         },
         {
-          "rank": 43,
+          "rank": 42,
           "name": "Electric Ladyland",
           "artist": "Jimi Hendrix",
           "plays": 31,
-          "was": 36,
+          "was": 43,
           "cover": "https://i.scdn.co/image/ab67616d00001e02522088789d49e216d9818292"
         },
         {
-          "rank": 44,
+          "rank": 43,
           "name": "Chicken Talk",
           "artist": "Gucci Mane",
           "plays": 30,
-          "was": 47,
+          "was": 44,
           "cover": "https://i.scdn.co/image/ab67616d00001e028421d2b858fcbe20d23f71c9"
         },
         {
+          "rank": 44,
+          "name": "Wave Pack",
+          "artist": "Max B",
+          "plays": 29,
+          "new": true,
+          "cover": "https://i.scdn.co/image/ab67616d00001e0249886a33144b99470fe7a413"
+        },
+        {
           "rank": 45,
-          "name": "All Eyez On Me",
-          "artist": "2Pac",
-          "plays": 30,
-          "was": 45,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02073aebff28f79959d2543596"
+          "name": "Parfum quartier",
+          "artist": "Jul",
+          "plays": 28,
+          "was": 48,
+          "cover": "https://i.scdn.co/image/ab67616d00001e0243c8b89de39bc66cf21c4674"
         },
         {
           "rank": 46,
           "name": "One of Wun",
           "artist": "Gunna",
-          "plays": 27,
-          "was": 48,
+          "plays": 28,
+          "was": 46,
           "cover": "https://i.scdn.co/image/ab67616d00001e029a0cbe7c93bc691f48f356ed"
         },
         {
           "rank": 47,
-          "name": "DAYTONA",
-          "artist": "Pusha T",
+          "name": "All Eyez On Me",
+          "artist": "2Pac",
           "plays": 27,
-          "was": 49,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02263555eebbe2b375593aa31e"
+          "was": 45,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02073aebff28f79959d2543596"
         },
         {
           "rank": 48,
-          "name": "Parfum quartier",
-          "artist": "Jul",
-          "plays": 26,
-          "new": true,
-          "cover": "https://i.scdn.co/image/ab67616d00001e0243c8b89de39bc66cf21c4674"
+          "name": "DAYTONA",
+          "artist": "Pusha T",
+          "plays": 27,
+          "was": 47,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02263555eebbe2b375593aa31e"
         },
         {
           "rank": 49,
-          "name": "The Dark Side of the Moon",
-          "artist": "Pink Floyd",
-          "plays": 26,
+          "name": "Barter 6",
+          "artist": "Young Thug",
+          "plays": 25,
           "new": true,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02db216ca805faf5fe35df4ee6"
+          "cover": "https://i.scdn.co/image/ab67616d00001e0288053a98d0abb8ed3a02efe1"
         },
         {
           "rank": 50,
-          "name": "AI YoungBoy 2",
-          "artist": "YoungBoy Never Broke Again",
+          "name": "Dans ma paranoïa",
+          "artist": "Jul",
           "plays": 25,
           "new": true,
-          "cover": "https://i.scdn.co/image/ab67616d00001e024a92eb0e4fcbe2fb6e1208e5"
+          "cover": "https://i.scdn.co/image/ab67616d00001e0285d9fb2e7833cb239769c02d"
         }
       ],
       "genres": []
@@ -2334,22 +2334,22 @@
     {
       "id": "1y",
       "label": "1 Year",
-      "from": "2025-11-24",
-      "to": "2026-11-22",
-      "plays": 10228,
-      "previousPlays": 16138,
+      "from": "2025-12-01",
+      "to": "2026-11-29",
+      "plays": 10077,
+      "previousPlays": 15889,
       "artists": [
         {
           "rank": 1,
           "name": "A$AP Rocky",
-          "plays": 989,
+          "plays": 991,
           "was": 1,
           "image": "https://i.scdn.co/image/ab67616100005174ad160b333f9a240f84aff7d7"
         },
         {
           "rank": 2,
           "name": "Lil Wayne",
-          "plays": 509,
+          "plays": 510,
           "was": 2,
           "image": "https://i.scdn.co/image/ab67616100005174998010cd1075921b5faf16b2"
         },
@@ -2363,14 +2363,14 @@
         {
           "rank": 4,
           "name": "Young Thug",
-          "plays": 484,
+          "plays": 481,
           "was": 4,
           "image": "https://i.scdn.co/image/ab676161000051749f2fb33940aac624dc5d100d"
         },
         {
           "rank": 5,
           "name": "Future",
-          "plays": 476,
+          "plays": 477,
           "was": 5,
           "image": "https://i.scdn.co/image/ab676161000051742c472c891062acb4f3068583"
         },
@@ -2378,34 +2378,34 @@
           "rank": 6,
           "name": "Prince",
           "plays": 455,
-          "was": 7,
+          "was": 6,
           "image": "https://i.scdn.co/image/ab67616100005174adf109a73dae96653131b023"
         },
         {
           "rank": 7,
           "name": "Guns N' Roses",
           "plays": 439,
-          "was": 6,
+          "was": 7,
           "image": "https://i.scdn.co/image/ab6761610000517450defaf9fc059a1efc541f4c"
         },
         {
           "rank": 8,
           "name": "Kodak Black",
-          "plays": 332,
+          "plays": 331,
           "was": 8,
           "image": "https://i.scdn.co/image/ab67616100005174cbca429e353792c21e52edae"
         },
         {
           "rank": 9,
           "name": "50 Cent",
-          "plays": 286,
+          "plays": 305,
           "was": 9,
           "image": "https://i.scdn.co/image/963d01f8d5bf15d44b493c3b83e2694f029e3b45"
         },
         {
           "rank": 10,
           "name": "Michael Jackson",
-          "plays": 274,
+          "plays": 268,
           "was": 10,
           "image": "https://i.scdn.co/image/ab67616100005174997cc9a4aec335d46c9481fd"
         },
@@ -2413,273 +2413,273 @@
           "rank": 11,
           "name": "Jimi Hendrix",
           "plays": 245,
-          "was": 12,
+          "was": 11,
           "image": "https://i.scdn.co/image/ab6761610000517490c8b988fa6e6b40e0d0bf81"
         },
         {
           "rank": 12,
           "name": "Playboi Carti",
-          "plays": 244,
-          "was": 11,
+          "plays": 221,
+          "was": 12,
           "image": "https://i.scdn.co/image/ab67616100005174ba50ca67ffc3097f6ea1710a"
         },
         {
           "rank": 13,
-          "name": "Outkast",
-          "plays": 203,
-          "was": 14,
-          "image": "https://i.scdn.co/image/ab676161000051740cb3f95b9f8f7337e135a925"
-        },
-        {
-          "rank": 14,
           "name": "Travis Scott",
           "plays": 197,
-          "was": 15,
+          "was": 14,
           "image": "https://i.scdn.co/image/ab6761610000517419c2790744c792d05570bb71"
         },
         {
-          "rank": 15,
+          "rank": 14,
           "name": "Dr. Dre",
           "plays": 190,
-          "was": 13,
+          "was": 15,
           "image": "https://i.scdn.co/image/ab6772690000dd22250b3af4b06e1fcf538d398b"
         },
         {
-          "rank": 16,
+          "rank": 15,
           "name": "SahBabii",
           "plays": 187,
-          "was": 17,
+          "was": 16,
           "image": "https://i.scdn.co/image/ab676161000051746a379e26fd4999a0b9bc9baa"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "name": "Booba",
           "plays": 185,
-          "was": 18,
+          "was": 17,
           "image": "https://i.scdn.co/image/ab6761610000517496b3ab10e89bad078d125c3a"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "name": "JAŸ-Z",
           "plays": 179,
-          "was": 16,
+          "was": 18,
           "image": "https://i.scdn.co/image/ab6761610000517473de139b5475bf01f2bff759"
+        },
+        {
+          "rank": 18,
+          "name": "Earth, Wind & Fire",
+          "plays": 173,
+          "was": 20,
+          "image": "https://i.scdn.co/image/ab676161000051749722e16a886767adf1178f92"
         },
         {
           "rank": 19,
           "name": "Joey Bada$$",
           "plays": 158,
-          "was": 20,
+          "was": 19,
           "image": "https://i.scdn.co/image/ab67616100005174ae01fe0d10cd8ebb4707c461"
         },
         {
           "rank": 20,
-          "name": "Earth, Wind & Fire",
-          "plays": 154,
-          "was": 23,
-          "image": "https://i.scdn.co/image/ab676161000051749722e16a886767adf1178f92"
-        },
-        {
-          "rank": 21,
           "name": "Chief Keef",
-          "plays": 149,
+          "plays": 150,
           "was": 21,
           "image": "https://i.scdn.co/image/ab67616100005174e816aaf5f96c04fdfa8fadc7"
         },
         {
-          "rank": 22,
+          "rank": 21,
           "name": "Jul",
-          "plays": 140,
+          "plays": 145,
           "was": 22,
           "image": "https://i.scdn.co/image/ab67616100005174aa70253f73793a0ff061069e"
         },
         {
-          "rank": 23,
+          "rank": 22,
           "name": "Gucci Mane",
-          "plays": 123,
-          "was": 24,
+          "plays": 122,
+          "was": 23,
           "image": "https://i.scdn.co/image/ab67616100005174b9b77f64bd278ffde2c94428"
         },
         {
-          "rank": 24,
-          "name": "Migos",
+          "rank": 23,
+          "name": "Outkast",
           "plays": 112,
-          "was": 26,
-          "image": "https://i.scdn.co/image/ab67616100005174f4593f7b778219838d858c34"
+          "was": 13,
+          "image": "https://i.scdn.co/image/ab676161000051740cb3f95b9f8f7337e135a925"
+        },
+        {
+          "rank": 24,
+          "name": "Kendrick Lamar",
+          "plays": 110,
+          "was": 25,
+          "image": "https://i.scdn.co/image/ab6761610000517439ba6dcd4355c03de0b50918"
         },
         {
           "rank": 25,
-          "name": "Kendrick Lamar",
-          "plays": 110,
-          "was": 27,
-          "image": "https://i.scdn.co/image/ab6761610000517439ba6dcd4355c03de0b50918"
+          "name": "Migos",
+          "plays": 108,
+          "was": 24,
+          "image": "https://i.scdn.co/image/ab67616100005174f4593f7b778219838d858c34"
         },
         {
           "rank": 26,
           "name": "Snoop Dogg",
           "plays": 108,
-          "was": 25,
+          "was": 26,
           "image": "https://i.scdn.co/image/ab67616100005174c19a88576ebe6fcbb325c297"
         },
         {
           "rank": 27,
-          "name": "21 Savage",
-          "plays": 106,
-          "was": 28,
-          "image": "https://i.scdn.co/image/ab676161000051744f8f76117470957c0e81e5b2"
-        },
-        {
-          "rank": 28,
           "name": "Marvin Gaye",
           "plays": 95,
-          "was": 39,
+          "was": 28,
           "image": "https://i.scdn.co/image/f69e669cd95c6008c6220fd060982ff9516ed636"
         },
         {
-          "rank": 29,
-          "name": "Max B",
-          "plays": 95,
-          "was": 19,
-          "image": "https://i.scdn.co/image/ab67616100005174d506af2354c75870a686bbcf"
-        },
-        {
-          "rank": 30,
-          "name": "Bruno Mars",
-          "plays": 94,
-          "was": 29,
-          "image": "https://i.scdn.co/image/ab67616100005174c7688aad1bf03986934d7e26"
-        },
-        {
-          "rank": 31,
+          "rank": 28,
           "name": "DMX",
-          "plays": 93,
-          "was": 30,
+          "plays": 94,
+          "was": 31,
           "image": "https://i.scdn.co/image/ab67616100005174cb1663ad23538120ad7a20c3"
         },
         {
-          "rank": 32,
-          "name": "A$AP Mob",
-          "plays": 91,
-          "was": 31,
-          "image": "https://i.scdn.co/image/ab67616100005174566918b7180f8965defe862e"
+          "rank": 29,
+          "name": "Bruno Mars",
+          "plays": 94,
+          "was": 30,
+          "image": "https://i.scdn.co/image/ab67616100005174c7688aad1bf03986934d7e26"
         },
         {
-          "rank": 33,
-          "name": "2Pac",
-          "plays": 90,
-          "was": 34,
-          "image": "https://i.scdn.co/image/ab676161000051747f5cc432c9c109248ebec1ac"
-        },
-        {
-          "rank": 34,
-          "name": "The Notorious B.I.G.",
-          "plays": 90,
-          "was": 32,
-          "image": "https://i.scdn.co/image/9bb42de208edcb69653a8e7951fa93b13f598cdd"
-        },
-        {
-          "rank": 35,
+          "rank": 30,
           "name": "Kanye West",
-          "plays": 89,
-          "was": 33,
+          "plays": 90,
+          "was": 35,
           "image": "https://i.scdn.co/image/ab676161000051746e835a500e791bf9c27a422a"
         },
         {
+          "rank": 31,
+          "name": "A$AP Mob",
+          "plays": 90,
+          "was": 32,
+          "image": "https://i.scdn.co/image/ab67616100005174566918b7180f8965defe862e"
+        },
+        {
+          "rank": 32,
+          "name": "2Pac",
+          "plays": 90,
+          "was": 33,
+          "image": "https://i.scdn.co/image/ab676161000051747f5cc432c9c109248ebec1ac"
+        },
+        {
+          "rank": 33,
+          "name": "The Notorious B.I.G.",
+          "plays": 90,
+          "was": 34,
+          "image": "https://i.scdn.co/image/9bb42de208edcb69653a8e7951fa93b13f598cdd"
+        },
+        {
+          "rank": 34,
+          "name": "21 Savage",
+          "plays": 83,
+          "was": 27,
+          "image": "https://i.scdn.co/image/ab676161000051744f8f76117470957c0e81e5b2"
+        },
+        {
+          "rank": 35,
+          "name": "Max B",
+          "plays": 82,
+          "was": 29,
+          "image": "https://i.scdn.co/image/ab67616100005174d506af2354c75870a686bbcf"
+        },
+        {
           "rank": 36,
-          "name": "Sherifflazone",
-          "plays": 88,
-          "was": 35,
-          "image": "https://i.scdn.co/image/ab676161000051745792e3fea99671916fde77ab"
-        },
-        {
-          "rank": 37,
-          "name": "Lil Uzi Vert",
-          "plays": 76,
-          "was": 36,
-          "image": "https://i.scdn.co/image/ab676161000051740eb7019b6bb9ce078a9ac03b"
-        },
-        {
-          "rank": 38,
           "name": "Project Pat",
           "plays": 75,
-          "was": 37,
+          "was": 38,
           "image": "https://i.scdn.co/image/ab67616100005174149da8d8ca89a80f86eda706"
         },
         {
-          "rank": 39,
+          "rank": 37,
           "name": "Pink Floyd",
           "plays": 74,
-          "was": 38,
+          "was": 39,
           "image": "https://i.scdn.co/image/ab67616100005174c424aa2c2ffe2c2a1b1f4837"
         },
         {
-          "rank": 40,
+          "rank": 38,
           "name": "The Game",
           "plays": 71,
           "was": 40,
           "image": "https://i.scdn.co/image/ab67616100005174a657aa5506945d264e147244"
         },
         {
-          "rank": 41,
+          "rank": 39,
           "name": "YoungBoy Never Broke Again",
           "plays": 69,
           "was": 41,
           "image": "https://i.scdn.co/image/ab67616100005174776e469c846c205685141317"
         },
         {
-          "rank": 42,
+          "rank": 40,
           "name": "Stevie Wonder",
           "plays": 66,
-          "was": 45,
+          "was": 42,
           "image": "https://i.scdn.co/image/37c7875911b1d8195b05d40061a86bd01908a0d9"
         },
         {
-          "rank": 43,
+          "rank": 41,
           "name": "Huncho Jack",
           "plays": 65,
-          "was": 42,
+          "was": 43,
           "image": "https://i.scdn.co/image/ab67616d00001e02631973893e94d01cfcdf0e5e"
         },
         {
-          "rank": 44,
+          "rank": 42,
+          "name": "Lil Uzi Vert",
+          "plays": 64,
+          "was": 37,
+          "image": "https://i.scdn.co/image/ab676161000051740eb7019b6bb9ce078a9ac03b"
+        },
+        {
+          "rank": 43,
           "name": "Gunna",
-          "plays": 61,
-          "was": 43,
+          "plays": 62,
+          "was": 44,
           "image": "https://i.scdn.co/image/ab67616100005174b99bd0e431142f2919a58276"
         },
         {
-          "rank": 45,
+          "rank": 44,
           "name": "Bob Marley & The Wailers",
           "plays": 57,
-          "was": 46,
+          "was": 45,
           "image": "https://i.scdn.co/image/4cd57e5e12ea2c24644c40886d65a9b22eca9802"
+        },
+        {
+          "rank": 45,
+          "name": "Doc Gynéco",
+          "plays": 56,
+          "new": true,
+          "image": "https://i.scdn.co/image/ab67616100005174b014833535144c20f64ae1ed"
         },
         {
           "rank": 46,
           "name": "Lil Baby",
           "plays": 52,
-          "was": 47,
+          "was": 46,
           "image": "https://i.scdn.co/image/ab67616100005174345f9be864ad543c7597936e"
         },
         {
           "rank": 47,
           "name": "Daft Punk",
           "plays": 50,
-          "was": 48,
+          "was": 47,
           "image": "https://i.scdn.co/image/ab67616100005174d3aa7cc0e419b6c459b08e8e"
         },
         {
           "rank": 48,
           "name": "Pusha T",
           "plays": 47,
-          "was": 49,
+          "was": 48,
           "image": "https://i.scdn.co/image/ab67616100005174c5b88a3924d8318f25f20594"
         },
         {
           "rank": 49,
           "name": "Nas",
           "plays": 46,
-          "was": 44,
+          "was": 49,
           "image": "https://i.scdn.co/image/ab67616100005174153198caeef9e3bda92f9285"
         },
         {
@@ -2712,7 +2712,7 @@
           "name": "Purple Rain",
           "artist": "Prince",
           "plays": 33,
-          "was": 6,
+          "was": 3,
           "cover": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782"
         },
         {
@@ -2720,7 +2720,7 @@
           "name": "Ensalada (feat. Anderson .Paak)",
           "artist": "Freddie Gibbs",
           "plays": 33,
-          "was": 3,
+          "was": 4,
           "cover": "https://i.scdn.co/image/ab67616d00001e02e098f51a1a2ebb827dc6099a"
         },
         {
@@ -2728,7 +2728,7 @@
           "name": "March Madness",
           "artist": "Future",
           "plays": 32,
-          "was": 11,
+          "was": 5,
           "cover": "https://i.scdn.co/image/ab67616d00001e02dc014d6cf51f0ff8bdd76764"
         },
         {
@@ -2736,7 +2736,7 @@
           "name": "Sweet Child O' Mine",
           "artist": "Guns N' Roses",
           "plays": 32,
-          "was": 4,
+          "was": 6,
           "cover": "https://i.scdn.co/image/ab67616d00001e0221ebf49b3292c3f0f575f0f5"
         },
         {
@@ -2744,7 +2744,7 @@
           "name": "Mannequin Challenge (feat. Juice WRLD)",
           "artist": "Young Thug",
           "plays": 32,
-          "was": 5,
+          "was": 7,
           "cover": "https://i.scdn.co/image/ab67616d00001e02caca74e1aa8e32cd44bb5c8f"
         },
         {
@@ -2752,7 +2752,7 @@
           "name": "Swing My Door",
           "artist": "Gucci Mane",
           "plays": 30,
-          "was": 13,
+          "was": 8,
           "cover": "https://i.scdn.co/image/ab67616d00001e028421d2b858fcbe20d23f71c9"
         },
         {
@@ -2760,7 +2760,7 @@
           "name": "Peso",
           "artist": "A$AP Rocky",
           "plays": 30,
-          "was": 10,
+          "was": 9,
           "cover": "https://i.scdn.co/image/ab67616d00001e02c8ced8a4d6b6b61eb592f3dd"
         },
         {
@@ -2768,7 +2768,7 @@
           "name": "1995",
           "artist": "Freddie Gibbs",
           "plays": 30,
-          "was": 8,
+          "was": 10,
           "cover": "https://i.scdn.co/image/ab67616d00001e02e098f51a1a2ebb827dc6099a"
         },
         {
@@ -2776,7 +2776,7 @@
           "name": "Nightrain",
           "artist": "Guns N' Roses",
           "plays": 30,
-          "was": 9,
+          "was": 11,
           "cover": "https://i.scdn.co/image/ab67616d00001e0221ebf49b3292c3f0f575f0f5"
         },
         {
@@ -2789,18 +2789,18 @@
         },
         {
           "rank": 13,
-          "name": "Change My Ways",
-          "artist": "Kodak Black",
-          "plays": 29,
-          "was": 7,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02583ce93dc89d84218f233ea7"
+          "name": "Parfum quartier",
+          "artist": "Jul",
+          "plays": 28,
+          "was": 24,
+          "cover": "https://i.scdn.co/image/ab67616d00001e0243c8b89de39bc66cf21c4674"
         },
         {
           "rank": 14,
           "name": "Baby I'm a Star",
           "artist": "Prince",
           "plays": 28,
-          "was": 19,
+          "was": 14,
           "cover": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782"
         },
         {
@@ -2808,51 +2808,59 @@
           "name": "How It Was (feat. Future)",
           "artist": "DJ ESCO",
           "plays": 28,
-          "was": 14,
+          "was": 15,
           "cover": "https://i.scdn.co/image/ab67616d00001e02bb968dd661c5d00566f39548"
         },
         {
           "rank": 16,
-          "name": "Welcome To The Jungle",
-          "artist": "Guns N' Roses",
+          "name": "Change My Ways",
+          "artist": "Kodak Black",
           "plays": 28,
-          "was": 15,
-          "cover": "https://i.scdn.co/image/ab67616d00001e0221ebf49b3292c3f0f575f0f5"
+          "was": 13,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02583ce93dc89d84218f233ea7"
         },
         {
           "rank": 17,
-          "name": "When Doves Cry",
-          "artist": "Prince",
+          "name": "Welcome To The Jungle",
+          "artist": "Guns N' Roses",
           "plays": 28,
           "was": 16,
-          "cover": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782"
-        },
-        {
-          "rank": 18,
-          "name": "Temps mort",
-          "artist": "Booba",
-          "plays": 27,
-          "was": 22,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02de667b23df8eda37dcb6bd96"
-        },
-        {
-          "rank": 19,
-          "name": "Mar-a-Lago",
-          "artist": "Freddie Gibbs",
-          "plays": 27,
-          "was": 17,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02e098f51a1a2ebb827dc6099a"
-        },
-        {
-          "rank": 20,
-          "name": "Mr. Brownstone",
-          "artist": "Guns N' Roses",
-          "plays": 27,
-          "was": 18,
           "cover": "https://i.scdn.co/image/ab67616d00001e0221ebf49b3292c3f0f575f0f5"
         },
         {
+          "rank": 18,
+          "name": "When Doves Cry",
+          "artist": "Prince",
+          "plays": 28,
+          "was": 17,
+          "cover": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782"
+        },
+        {
+          "rank": 19,
+          "name": "Temps mort",
+          "artist": "Booba",
+          "plays": 27,
+          "was": 18,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02de667b23df8eda37dcb6bd96"
+        },
+        {
+          "rank": 20,
+          "name": "Mar-a-Lago",
+          "artist": "Freddie Gibbs",
+          "plays": 27,
+          "was": 19,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02e098f51a1a2ebb827dc6099a"
+        },
+        {
           "rank": 21,
+          "name": "Mr. Brownstone",
+          "artist": "Guns N' Roses",
+          "plays": 27,
+          "was": 20,
+          "cover": "https://i.scdn.co/image/ab67616d00001e0221ebf49b3292c3f0f575f0f5"
+        },
+        {
+          "rank": 22,
           "name": "It's So Easy",
           "artist": "Guns N' Roses",
           "plays": 26,
@@ -2860,28 +2868,20 @@
           "cover": "https://i.scdn.co/image/ab67616d00001e0221ebf49b3292c3f0f575f0f5"
         },
         {
-          "rank": 22,
+          "rank": 23,
           "name": "Roll in Peace (feat. XXXTENTACION)",
           "artist": "Kodak Black",
           "plays": 26,
-          "was": 20,
+          "was": 22,
           "cover": "https://i.scdn.co/image/ab67616d00001e02583ce93dc89d84218f233ea7"
         },
         {
-          "rank": 23,
+          "rank": 24,
           "name": "Lemon Pepper Steppers",
           "artist": "Freddie Gibbs",
           "plays": 26,
           "was": 23,
           "cover": "https://i.scdn.co/image/ab67616d00001e02e098f51a1a2ebb827dc6099a"
-        },
-        {
-          "rank": 24,
-          "name": "Parfum quartier",
-          "artist": "Jul",
-          "plays": 26,
-          "was": 24,
-          "cover": "https://i.scdn.co/image/ab67616d00001e0243c8b89de39bc66cf21c4674"
         },
         {
           "rank": 25,
@@ -2896,7 +2896,7 @@
           "name": "Out Ta Get Me",
           "artist": "Guns N' Roses",
           "plays": 25,
-          "was": 27,
+          "was": 26,
           "cover": "https://i.scdn.co/image/ab67616d00001e0221ebf49b3292c3f0f575f0f5"
         },
         {
@@ -2904,7 +2904,7 @@
           "name": "Let's Go Crazy",
           "artist": "Prince",
           "plays": 25,
-          "was": 28,
+          "was": 27,
           "cover": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782"
         },
         {
@@ -2912,7 +2912,7 @@
           "name": "1985",
           "artist": "Freddie Gibbs",
           "plays": 25,
-          "was": 29,
+          "was": 28,
           "cover": "https://i.scdn.co/image/ab67616d00001e0252c24049a16d59e98a638651"
         },
         {
@@ -2920,19 +2920,35 @@
           "name": "November Rain",
           "artist": "Guns N' Roses",
           "plays": 25,
-          "was": 30,
+          "was": 29,
           "cover": "https://i.scdn.co/image/ab67616d00001e02e44963b8bb127552ac761873"
         },
         {
           "rank": 30,
-          "name": "Gas Station Sushi",
-          "artist": "Freddie Gibbs",
+          "name": "J'oublie tout",
+          "artist": "Jul",
           "plays": 24,
-          "was": 38,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02e098f51a1a2ebb827dc6099a"
+          "was": 34,
+          "cover": "https://i.scdn.co/image/ab67616d00001e0285d9fb2e7833cb239769c02d"
         },
         {
           "rank": 31,
+          "name": "If I Can't",
+          "artist": "50 Cent",
+          "plays": 24,
+          "was": 38,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02d843fabb75fef14010e30cae"
+        },
+        {
+          "rank": 32,
+          "name": "Gas Station Sushi",
+          "artist": "Freddie Gibbs",
+          "plays": 24,
+          "was": 30,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02e098f51a1a2ebb827dc6099a"
+        },
+        {
+          "rank": 33,
           "name": "Sum 2 Prove",
           "artist": "Lil Baby",
           "plays": 24,
@@ -2940,7 +2956,7 @@
           "cover": "https://i.scdn.co/image/ab67616d00001e02f46a9ad551acbdab8f72fd89"
         },
         {
-          "rank": 32,
+          "rank": 34,
           "name": "My Michelle",
           "artist": "Guns N' Roses",
           "plays": 24,
@@ -2948,7 +2964,7 @@
           "cover": "https://i.scdn.co/image/ab67616d00001e0221ebf49b3292c3f0f575f0f5"
         },
         {
-          "rank": 33,
+          "rank": 35,
           "name": "Paradise City",
           "artist": "Guns N' Roses",
           "plays": 24,
@@ -2956,51 +2972,35 @@
           "cover": "https://i.scdn.co/image/ab67616d00001e0221ebf49b3292c3f0f575f0f5"
         },
         {
-          "rank": 34,
-          "name": "J'oublie tout",
-          "artist": "Jul",
-          "plays": 23,
-          "was": 40,
-          "cover": "https://i.scdn.co/image/ab67616d00001e0285d9fb2e7833cb239769c02d"
-        },
-        {
-          "rank": 35,
-          "name": "Skinny Suge II",
-          "artist": "Freddie Gibbs",
-          "plays": 23,
-          "was": 47,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02e098f51a1a2ebb827dc6099a"
-        },
-        {
           "rank": 36,
-          "name": "Empanadas",
-          "artist": "Freddie Gibbs",
-          "plays": 23,
-          "new": true,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02e098f51a1a2ebb827dc6099a"
-        },
-        {
-          "rank": 37,
           "name": "Digits",
           "artist": "Young Thug",
           "plays": 23,
-          "was": 34,
+          "was": 37,
           "cover": "https://i.scdn.co/image/ab67616d00001e02a875c3ec944b4f164ab5c350"
         },
         {
-          "rank": 38,
-          "name": "If I Can't",
-          "artist": "50 Cent",
+          "rank": 37,
+          "name": "Skinny Suge II",
+          "artist": "Freddie Gibbs",
           "plays": 23,
-          "was": 26,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02d843fabb75fef14010e30cae"
+          "was": 35,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02e098f51a1a2ebb827dc6099a"
+        },
+        {
+          "rank": 38,
+          "name": "Empanadas",
+          "artist": "Freddie Gibbs",
+          "plays": 23,
+          "was": 36,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02e098f51a1a2ebb827dc6099a"
         },
         {
           "rank": 39,
           "name": "Think About You",
           "artist": "Guns N' Roses",
           "plays": 23,
-          "was": 35,
+          "was": 39,
           "cover": "https://i.scdn.co/image/ab67616d00001e0221ebf49b3292c3f0f575f0f5"
         },
         {
@@ -3008,7 +3008,7 @@
           "name": "Something to Rap About (feat. Tyler, The Creator)",
           "artist": "Freddie Gibbs",
           "plays": 23,
-          "was": 37,
+          "was": 40,
           "cover": "https://i.scdn.co/image/ab67616d00001e0252c24049a16d59e98a638651"
         },
         {
@@ -3016,7 +3016,7 @@
           "name": "I Still Love H.E.R.",
           "artist": "Freddie Gibbs",
           "plays": 22,
-          "new": true,
+          "was": 41,
           "cover": "https://i.scdn.co/image/ab67616d00001e02e098f51a1a2ebb827dc6099a"
         },
         {
@@ -3024,7 +3024,7 @@
           "name": "Houston Old Head",
           "artist": "A$AP Rocky",
           "plays": 22,
-          "was": 36,
+          "was": 42,
           "cover": "https://i.scdn.co/image/ab67616d00001e02c8ced8a4d6b6b61eb592f3dd"
         },
         {
@@ -3032,7 +3032,7 @@
           "name": "Computer Blue",
           "artist": "Prince",
           "plays": 22,
-          "was": 41,
+          "was": 43,
           "cover": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782"
         },
         {
@@ -3040,7 +3040,7 @@
           "name": "The Beautiful Ones",
           "artist": "Prince",
           "plays": 22,
-          "was": 42,
+          "was": 44,
           "cover": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782"
         },
         {
@@ -3048,7 +3048,7 @@
           "name": "Take Me with U",
           "artist": "Prince",
           "plays": 22,
-          "was": 43,
+          "was": 45,
           "cover": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782"
         },
         {
@@ -3056,7 +3056,7 @@
           "name": "God Is Perfect",
           "artist": "Freddie Gibbs",
           "plays": 22,
-          "was": 44,
+          "was": 46,
           "cover": "https://i.scdn.co/image/ab67616d00001e0252c24049a16d59e98a638651"
         },
         {
@@ -3064,32 +3064,32 @@
           "name": "Army",
           "artist": "SahBabii",
           "plays": 22,
-          "was": 46,
+          "was": 47,
           "cover": "https://i.scdn.co/image/ab67616d00001e023f202bc34780e1f6e760c285"
         },
         {
           "rank": 48,
-          "name": "Palace",
-          "artist": "A$AP Rocky",
+          "name": "High All The Time",
+          "artist": "50 Cent",
           "plays": 21,
-          "was": 50,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02c8ced8a4d6b6b61eb592f3dd"
+          "new": true,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02d843fabb75fef14010e30cae"
         },
         {
           "rank": 49,
-          "name": "You're Crazy",
-          "artist": "Guns N' Roses",
+          "name": "Palace",
+          "artist": "A$AP Rocky",
           "plays": 21,
           "was": 48,
-          "cover": "https://i.scdn.co/image/ab67616d00001e0221ebf49b3292c3f0f575f0f5"
+          "cover": "https://i.scdn.co/image/ab67616d00001e02c8ced8a4d6b6b61eb592f3dd"
         },
         {
           "rank": 50,
-          "name": "I Would Die 4 U",
-          "artist": "Prince",
+          "name": "You're Crazy",
+          "artist": "Guns N' Roses",
           "plays": 21,
-          "new": true,
-          "cover": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782"
+          "was": 49,
+          "cover": "https://i.scdn.co/image/ab67616d00001e0221ebf49b3292c3f0f575f0f5"
         }
       ],
       "albums": [
@@ -3097,7 +3097,7 @@
           "rank": 1,
           "name": "Project Baby 2: All Grown Up",
           "artist": "Kodak Black",
-          "plays": 331,
+          "plays": 330,
           "was": 1,
           "cover": "https://i.scdn.co/image/ab67616d00001e02583ce93dc89d84218f233ea7"
         },
@@ -3106,7 +3106,7 @@
           "name": "Alfredo 2",
           "artist": "Freddie Gibbs",
           "plays": 312,
-          "was": 3,
+          "was": 2,
           "cover": "https://i.scdn.co/image/ab67616d00001e02e098f51a1a2ebb827dc6099a"
         },
         {
@@ -3114,24 +3114,24 @@
           "name": "Appetite For Destruction",
           "artist": "Guns N' Roses",
           "plays": 301,
-          "was": 2,
+          "was": 3,
           "cover": "https://i.scdn.co/image/ab67616d00001e0221ebf49b3292c3f0f575f0f5"
         },
         {
           "rank": 4,
-          "name": "LIVE.LOVE.A$AP",
-          "artist": "A$AP Rocky",
-          "plays": 275,
+          "name": "Get Rich Or Die Tryin'",
+          "artist": "50 Cent",
+          "plays": 289,
           "was": 5,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02c8ced8a4d6b6b61eb592f3dd"
+          "cover": "https://i.scdn.co/image/ab67616d00001e02d843fabb75fef14010e30cae"
         },
         {
           "rank": 5,
-          "name": "Get Rich Or Die Tryin'",
-          "artist": "50 Cent",
-          "plays": 270,
+          "name": "LIVE.LOVE.A$AP",
+          "artist": "A$AP Rocky",
+          "plays": 275,
           "was": 4,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02d843fabb75fef14010e30cae"
+          "cover": "https://i.scdn.co/image/ab67616d00001e02c8ced8a4d6b6b61eb592f3dd"
         },
         {
           "rank": 6,
@@ -3162,7 +3162,7 @@
           "name": "Alfredo",
           "artist": "Freddie Gibbs",
           "plays": 196,
-          "was": 10,
+          "was": 9,
           "cover": "https://i.scdn.co/image/ab67616d00001e0252c24049a16d59e98a638651"
         },
         {
@@ -3170,7 +3170,7 @@
           "name": "Squidtastic",
           "artist": "SahBabii",
           "plays": 187,
-          "was": 11,
+          "was": 10,
           "cover": "https://i.scdn.co/image/ab67616d00001e023f202bc34780e1f6e760c285"
         },
         {
@@ -3178,7 +3178,7 @@
           "name": "Are You Experienced",
           "artist": "Jimi Hendrix",
           "plays": 183,
-          "was": 13,
+          "was": 11,
           "cover": "https://i.scdn.co/image/ab67616d00001e02c9adfbd773852e286faed040"
         },
         {
@@ -3186,7 +3186,7 @@
           "name": "Tha Carter",
           "artist": "Lil Wayne",
           "plays": 182,
-          "was": 9,
+          "was": 12,
           "cover": "https://i.scdn.co/image/ab67616d00001e0225d0b54bd30205d4ed2d5599"
         },
         {
@@ -3194,7 +3194,7 @@
           "name": "Tha Carter II",
           "artist": "Lil Wayne",
           "plays": 174,
-          "was": 12,
+          "was": 13,
           "cover": "https://i.scdn.co/image/ab67616d00001e022d1dcd542a31bb7c751cff28"
         },
         {
@@ -3202,7 +3202,7 @@
           "name": "1999",
           "artist": "Joey Bada$$",
           "plays": 158,
-          "was": 16,
+          "was": 14,
           "cover": "https://i.scdn.co/image/ab67616d00001e02fcd3724fba954e6104e4530d"
         },
         {
@@ -3210,7 +3210,7 @@
           "name": "For You",
           "artist": "Prince",
           "plays": 155,
-          "was": 18,
+          "was": 15,
           "cover": "https://i.scdn.co/image/ab67616d00001e02ae0e62cc351978ad5203fcfa"
         },
         {
@@ -3218,7 +3218,7 @@
           "name": "Temps mort",
           "artist": "Booba",
           "plays": 153,
-          "was": 19,
+          "was": 16,
           "cover": "https://i.scdn.co/image/ab67616d00001e02de667b23df8eda37dcb6bd96"
         },
         {
@@ -3226,7 +3226,7 @@
           "name": "The Blueprint",
           "artist": "JAŸ-Z",
           "plays": 151,
-          "was": 14,
+          "was": 17,
           "cover": "https://i.scdn.co/image/ab67616d00001e021b3f6f34954118500ed3e7a7"
         },
         {
@@ -3234,7 +3234,7 @@
           "name": "2001",
           "artist": "Dr. Dre",
           "plays": 145,
-          "was": 15,
+          "was": 18,
           "cover": "https://i.scdn.co/image/ab67616d00001e029b19c107109de740bad72df5"
         },
         {
@@ -3242,7 +3242,7 @@
           "name": "56 Nights",
           "artist": "Future",
           "plays": 143,
-          "was": 21,
+          "was": 19,
           "cover": "https://i.scdn.co/image/ab67616d00001e02dc014d6cf51f0ff8bdd76764"
         },
         {
@@ -3258,55 +3258,55 @@
           "name": "Finally Rich",
           "artist": "Chief Keef",
           "plays": 128,
-          "was": 23,
+          "was": 21,
           "cover": "https://i.scdn.co/image/ab67616d00001e02a76616abf60ce17491e95891"
         },
         {
           "rank": 22,
-          "name": "Southernplayalisticadillacmuzik",
-          "artist": "Outkast",
-          "plays": 126,
-          "was": 22,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02aa769e35e297a20f214d0c64"
-        },
-        {
-          "rank": 23,
           "name": "Use Your Illusion I",
           "artist": "Guns N' Roses",
           "plays": 120,
-          "was": 24,
+          "was": 23,
           "cover": "https://i.scdn.co/image/ab67616d00001e02e44963b8bb127552ac761873"
         },
         {
-          "rank": 24,
+          "rank": 23,
           "name": "Tha Carter III",
           "artist": "Lil Wayne",
           "plays": 119,
-          "was": 25,
+          "was": 24,
           "cover": "https://i.scdn.co/image/ab67616d00001e0233ebdffaa447ff19ce9f24bb"
         },
         {
-          "rank": 25,
+          "rank": 24,
           "name": "FUTURE",
           "artist": "Future",
           "plays": 116,
-          "was": 26,
+          "was": 25,
           "cover": "https://i.scdn.co/image/ab67616d00001e02e0b64c8be3c4e804abcb2696"
+        },
+        {
+          "rank": 25,
+          "name": "I Am",
+          "artist": "Earth, Wind & Fire",
+          "plays": 114,
+          "was": 29,
+          "cover": "https://i.scdn.co/image/ab67616d00001e028b2238ebc2b233ba73b8c4ca"
         },
         {
           "rank": 26,
           "name": "DS2",
           "artist": "Future",
           "plays": 112,
-          "was": 27,
+          "was": 26,
           "cover": "https://i.scdn.co/image/ab67616d00001e02b2592bea12d840fd096ef965"
         },
         {
           "rank": 27,
           "name": "Barter 6",
           "artist": "Young Thug",
-          "plays": 109,
-          "was": 29,
+          "plays": 110,
+          "was": 27,
           "cover": "https://i.scdn.co/image/ab67616d00001e0288053a98d0abb8ed3a02efe1"
         },
         {
@@ -3314,184 +3314,184 @@
           "name": "LONG.LIVE.A$AP (Deluxe Version)",
           "artist": "A$AP Rocky",
           "plays": 108,
-          "was": 30,
+          "was": 28,
           "cover": "https://i.scdn.co/image/ab67616d00001e022ae92030b51fb8135d694af9"
         },
         {
           "rank": 29,
-          "name": "I Am",
-          "artist": "Earth, Wind & Fire",
-          "plays": 104,
-          "was": 31,
-          "cover": "https://i.scdn.co/image/ab67616d00001e028b2238ebc2b233ba73b8c4ca"
-        },
-        {
-          "rank": 30,
           "name": "Doggystyle",
           "artist": "Snoop Dogg",
           "plays": 97,
-          "was": 28,
+          "was": 30,
           "cover": "https://i.scdn.co/image/ab67616d00001e02733af86f8dea9692a3f59d29"
         },
         {
-          "rank": 31,
-          "name": "Bad",
-          "artist": "Michael Jackson",
-          "plays": 94,
-          "was": 33,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02eb2087dcd1eb61f833bdedff"
-        },
-        {
-          "rank": 32,
-          "name": "Wave Pack",
-          "artist": "Max B",
-          "plays": 94,
-          "was": 17,
-          "cover": "https://i.scdn.co/image/ab67616d00001e0249886a33144b99470fe7a413"
-        },
-        {
-          "rank": 33,
+          "rank": 30,
           "name": "24K Magic",
           "artist": "Bruno Mars",
           "plays": 93,
-          "was": 34,
+          "was": 33,
           "cover": "https://i.scdn.co/image/ab67616d00001e02232711f7d66a1e19e89e28c5"
         },
         {
-          "rank": 34,
+          "rank": 31,
           "name": "What's Going On",
           "artist": "Marvin Gaye",
           "plays": 92,
-          "was": 44,
+          "was": 34,
           "cover": "https://i.scdn.co/image/ab67616d00001e02b36949bee43217351961ffbc"
         },
         {
-          "rank": 35,
+          "rank": 32,
+          "name": "Bad",
+          "artist": "Michael Jackson",
+          "plays": 90,
+          "was": 31,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02eb2087dcd1eb61f833bdedff"
+        },
+        {
+          "rank": 33,
           "name": "Off the Wall",
           "artist": "Michael Jackson",
-          "plays": 91,
-          "was": 32,
+          "plays": 89,
+          "was": 35,
           "cover": "https://i.scdn.co/image/ab67616d00001e022b74bf21c7e4f56758610949"
         },
         {
-          "rank": 36,
+          "rank": 34,
           "name": "It's Dark And Hell Is Hot",
           "artist": "DMX",
           "plays": 89,
-          "was": 35,
+          "was": 36,
           "cover": "https://i.scdn.co/image/ab67616d00001e0211658b970e0518be491871df"
         },
         {
-          "rank": 37,
+          "rank": 35,
           "name": "Playboi Carti",
           "artist": "Playboi Carti",
           "plays": 89,
-          "was": 36,
+          "was": 37,
           "cover": "https://i.scdn.co/image/ab67616d00001e02e31a279d267f3b3d8912e6f1"
         },
         {
-          "rank": 38,
+          "rank": 36,
           "name": "Ready to Die",
           "artist": "The Notorious B.I.G.",
           "plays": 89,
-          "was": 37,
+          "was": 38,
           "cover": "https://i.scdn.co/image/ab67616d00001e020f51e29700232d57fe8a0830"
         },
         {
-          "rank": 39,
+          "rank": 37,
           "name": "Cozy Tapes: Vol. 1 Friends -",
           "artist": "A$AP Mob",
-          "plays": 87,
-          "was": 38,
+          "plays": 86,
+          "was": 39,
           "cover": "https://i.scdn.co/image/ab67616d00001e0289deb057b142b1b37fac41a3"
         },
         {
-          "rank": 40,
+          "rank": 38,
           "name": "Die Lit",
           "artist": "Playboi Carti",
           "plays": 86,
-          "was": 39,
+          "was": 40,
           "cover": "https://i.scdn.co/image/ab67616d00001e02a1e867d40e7bb29ced5c0194"
         },
         {
-          "rank": 41,
+          "rank": 39,
+          "name": "Wave Pack",
+          "artist": "Max B",
+          "plays": 81,
+          "was": 32,
+          "cover": "https://i.scdn.co/image/ab67616d00001e0249886a33144b99470fe7a413"
+        },
+        {
+          "rank": 40,
           "name": "Slime Season 3",
           "artist": "Young Thug",
-          "plays": 85,
-          "was": 40,
+          "plays": 79,
+          "was": 41,
           "cover": "https://i.scdn.co/image/ab67616d00001e02a875c3ec944b4f164ab5c350"
         },
         {
-          "rank": 42,
+          "rank": 41,
           "name": "Parade - Music from the Motion Picture Under the Cherry Moon",
           "artist": "Prince",
           "plays": 78,
-          "new": true,
+          "was": 42,
           "cover": "https://i.scdn.co/image/ab67616d00001e0223cc0f0a925845a3de4aca38"
         },
         {
-          "rank": 43,
+          "rank": 42,
           "name": "Mista Don't Play: Everythangs Workin",
           "artist": "Project Pat",
           "plays": 75,
-          "was": 41,
+          "was": 43,
           "cover": "https://i.scdn.co/image/ab67616d00001e0231a9a92a652223ca76817a90"
         },
         {
-          "rank": 44,
-          "name": "ATLiens",
+          "rank": 43,
+          "name": "Southernplayalisticadillacmuzik",
           "artist": "Outkast",
-          "plays": 72,
-          "was": 42,
-          "cover": "https://i.scdn.co/image/ab67616d00001e0284be563c5931d7ef35706148"
+          "plays": 73,
+          "was": 22,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02aa769e35e297a20f214d0c64"
         },
         {
-          "rank": 45,
+          "rank": 44,
           "name": "The Documentary",
           "artist": "The Game",
           "plays": 71,
-          "was": 43,
+          "was": 45,
           "cover": "https://i.scdn.co/image/ab67616d00001e02b1d860ab1ba847e778b2796d"
         },
         {
-          "rank": 46,
-          "name": "Culture",
-          "artist": "Migos",
-          "plays": 68,
-          "was": 45,
-          "cover": "https://i.scdn.co/image/ab67616d00001e026275aeac316378b0dd4f31fd"
-        },
-        {
-          "rank": 47,
-          "name": "Whole Lotta Red",
-          "artist": "Playboi Carti",
-          "plays": 66,
-          "was": 46,
-          "cover": "https://i.scdn.co/image/ab67616d00001e0298ea0e689c91f8fea726d9bb"
-        },
-        {
-          "rank": 48,
+          "rank": 45,
           "name": "Slime Season",
           "artist": "Young Thug",
-          "plays": 66,
-          "was": 47,
+          "plays": 67,
+          "was": 48,
           "cover": "https://i.scdn.co/image/ab67616d00001e0270d17ff1637f906dfabdfea4"
         },
         {
-          "rank": 49,
+          "rank": 46,
           "name": "Huncho Jack, Jack Huncho",
           "artist": "Huncho Jack",
           "plays": 65,
-          "was": 48,
+          "was": 49,
           "cover": "https://i.scdn.co/image/ab67616d00001e02631973893e94d01cfcdf0e5e"
         },
         {
-          "rank": 50,
+          "rank": 47,
           "name": "Electric Ladyland",
           "artist": "Jimi Hendrix",
           "plays": 62,
-          "new": true,
+          "was": 50,
           "cover": "https://i.scdn.co/image/ab67616d00001e02522088789d49e216d9818292"
+        },
+        {
+          "rank": 48,
+          "name": "Culture",
+          "artist": "Migos",
+          "plays": 62,
+          "was": 46,
+          "cover": "https://i.scdn.co/image/ab67616d00001e026275aeac316378b0dd4f31fd"
+        },
+        {
+          "rank": 49,
+          "name": "TESTING",
+          "artist": "A$AP Rocky",
+          "plays": 60,
+          "new": true,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02bfcb8d00cee4f8257a6b7fe1"
+        },
+        {
+          "rank": 50,
+          "name": "Raise!",
+          "artist": "Earth, Wind & Fire",
+          "plays": 56,
+          "new": true,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02e691caf11b86a3729899a304"
         }
       ],
       "genres": []
@@ -3500,13 +3500,13 @@
       "id": "all",
       "label": "All Time",
       "from": "2023-12-25",
-      "to": "2026-11-22",
-      "plays": 40982,
+      "to": "2026-11-29",
+      "plays": 41117,
       "artists": [
         {
           "rank": 1,
           "name": "A$AP Rocky",
-          "plays": 4249,
+          "plays": 4251,
           "was": 1,
           "image": "https://i.scdn.co/image/ab67616100005174ad160b333f9a240f84aff7d7"
         },
@@ -3520,7 +3520,7 @@
         {
           "rank": 3,
           "name": "Kanye West",
-          "plays": 2171,
+          "plays": 2172,
           "was": 3,
           "image": "https://i.scdn.co/image/ab676161000051746e835a500e791bf9c27a422a"
         },
@@ -3541,21 +3541,21 @@
         {
           "rank": 6,
           "name": "Future",
-          "plays": 1813,
+          "plays": 1814,
           "was": 6,
           "image": "https://i.scdn.co/image/ab676161000051742c472c891062acb4f3068583"
         },
         {
           "rank": 7,
           "name": "Young Thug",
-          "plays": 1665,
+          "plays": 1670,
           "was": 7,
           "image": "https://i.scdn.co/image/ab676161000051749f2fb33940aac624dc5d100d"
         },
         {
           "rank": 8,
           "name": "Lil Wayne",
-          "plays": 1658,
+          "plays": 1659,
           "was": 8,
           "image": "https://i.scdn.co/image/ab67616100005174998010cd1075921b5faf16b2"
         },
@@ -3590,7 +3590,7 @@
         {
           "rank": 13,
           "name": "Migos",
-          "plays": 584,
+          "plays": 586,
           "was": 13,
           "image": "https://i.scdn.co/image/ab67616100005174f4593f7b778219838d858c34"
         },
@@ -3603,17 +3603,17 @@
         },
         {
           "rank": 15,
-          "name": "Lil Uzi Vert",
-          "plays": 569,
-          "was": 15,
-          "image": "https://i.scdn.co/image/ab676161000051740eb7019b6bb9ce078a9ac03b"
+          "name": "50 Cent",
+          "plays": 573,
+          "was": 16,
+          "image": "https://i.scdn.co/image/963d01f8d5bf15d44b493c3b83e2694f029e3b45"
         },
         {
           "rank": 16,
-          "name": "50 Cent",
-          "plays": 554,
-          "was": 16,
-          "image": "https://i.scdn.co/image/963d01f8d5bf15d44b493c3b83e2694f029e3b45"
+          "name": "Lil Uzi Vert",
+          "plays": 570,
+          "was": 15,
+          "image": "https://i.scdn.co/image/ab676161000051740eb7019b6bb9ce078a9ac03b"
         },
         {
           "rank": 17,
@@ -3654,35 +3654,35 @@
           "rank": 22,
           "name": "Prince",
           "plays": 455,
-          "was": 26,
+          "was": 22,
           "image": "https://i.scdn.co/image/ab67616100005174adf109a73dae96653131b023"
         },
         {
           "rank": 23,
           "name": "SahBabii",
           "plays": 447,
-          "was": 22,
+          "was": 23,
           "image": "https://i.scdn.co/image/ab676161000051746a379e26fd4999a0b9bc9baa"
         },
         {
           "rank": 24,
           "name": "¥$",
           "plays": 447,
-          "was": 23,
+          "was": 24,
           "image": "https://i.scdn.co/image/ab67616100005174a670555775b5381ac0519658"
         },
         {
           "rank": 25,
           "name": "Pink Floyd",
           "plays": 446,
-          "was": 24,
+          "was": 25,
           "image": "https://i.scdn.co/image/ab67616100005174c424aa2c2ffe2c2a1b1f4837"
         },
         {
           "rank": 26,
           "name": "Quavo",
-          "plays": 438,
-          "was": 25,
+          "plays": 439,
+          "was": 26,
           "image": "https://i.scdn.co/image/ab67616100005174516b687c9a1571dd3ecb5e05"
         },
         {
@@ -3696,20 +3696,20 @@
           "rank": 28,
           "name": "Jimi Hendrix",
           "plays": 401,
-          "was": 29,
+          "was": 28,
           "image": "https://i.scdn.co/image/ab6761610000517490c8b988fa6e6b40e0d0bf81"
         },
         {
           "rank": 29,
           "name": "Kid Cudi",
           "plays": 398,
-          "was": 28,
+          "was": 29,
           "image": "https://i.scdn.co/image/ab676161000051745f00bb6dd7a7008d14156630"
         },
         {
           "rank": 30,
           "name": "Chief Keef",
-          "plays": 378,
+          "plays": 379,
           "was": 30,
           "image": "https://i.scdn.co/image/ab67616100005174e816aaf5f96c04fdfa8fadc7"
         },
@@ -3744,7 +3744,7 @@
         {
           "rank": 35,
           "name": "A$AP Mob",
-          "plays": 255,
+          "plays": 267,
           "was": 35,
           "image": "https://i.scdn.co/image/ab67616100005174566918b7180f8965defe862e"
         },
@@ -3806,17 +3806,17 @@
         },
         {
           "rank": 44,
+          "name": "Jul",
+          "plays": 207,
+          "was": 45,
+          "image": "https://i.scdn.co/image/ab67616100005174aa70253f73793a0ff061069e"
+        },
+        {
+          "rank": 45,
           "name": "Booba",
           "plays": 204,
           "was": 44,
           "image": "https://i.scdn.co/image/ab6761610000517496b3ab10e89bad078d125c3a"
-        },
-        {
-          "rank": 45,
-          "name": "Jul",
-          "plays": 202,
-          "was": 45,
-          "image": "https://i.scdn.co/image/ab67616100005174aa70253f73793a0ff061069e"
         },
         {
           "rank": 46,
@@ -3827,31 +3827,31 @@
         },
         {
           "rank": 47,
-          "name": "Stevie Wonder",
-          "plays": 166,
-          "was": 49,
-          "image": "https://i.scdn.co/image/37c7875911b1d8195b05d40061a86bd01908a0d9"
+          "name": "Earth, Wind & Fire",
+          "plays": 174,
+          "new": true,
+          "image": "https://i.scdn.co/image/ab676161000051749722e16a886767adf1178f92"
         },
         {
           "rank": 48,
-          "name": "Bruno Mars",
-          "plays": 166,
-          "was": 47,
-          "image": "https://i.scdn.co/image/ab67616100005174c7688aad1bf03986934d7e26"
-        },
-        {
-          "rank": 49,
           "name": "Max B",
-          "plays": 161,
-          "was": 48,
+          "plays": 169,
+          "was": 49,
           "image": "https://i.scdn.co/image/ab67616100005174d506af2354c75870a686bbcf"
         },
         {
+          "rank": 49,
+          "name": "Stevie Wonder",
+          "plays": 166,
+          "was": 47,
+          "image": "https://i.scdn.co/image/37c7875911b1d8195b05d40061a86bd01908a0d9"
+        },
+        {
           "rank": 50,
-          "name": "Joey Bada$$",
-          "plays": 158,
-          "was": 50,
-          "image": "https://i.scdn.co/image/ab67616100005174ae01fe0d10cd8ebb4707c461"
+          "name": "Bruno Mars",
+          "plays": 166,
+          "was": 48,
+          "image": "https://i.scdn.co/image/ab67616100005174c7688aad1bf03986934d7e26"
         }
       ],
       "tracks": [
@@ -3996,7 +3996,7 @@
           "name": "Bass",
           "artist": "A$AP Rocky",
           "plays": 91,
-          "was": 20,
+          "was": 18,
           "cover": "https://i.scdn.co/image/ab67616d00001e02c8ced8a4d6b6b61eb592f3dd"
         },
         {
@@ -4004,7 +4004,7 @@
           "name": "I KNOW ?",
           "artist": "Travis Scott",
           "plays": 91,
-          "was": 18,
+          "was": 19,
           "cover": "https://i.scdn.co/image/ab67616d00001e0204481c826dd292e5e4983b3f"
         },
         {
@@ -4012,11 +4012,19 @@
           "name": "MAFIA",
           "artist": "Travis Scott",
           "plays": 91,
-          "was": 19,
+          "was": 20,
           "cover": "https://i.scdn.co/image/ab67616d00001e02032c66bf1cb2bb1a9558c5db"
         },
         {
           "rank": 21,
+          "name": "With Them",
+          "artist": "Young Thug",
+          "plays": 88,
+          "was": 23,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02a875c3ec944b4f164ab5c350"
+        },
+        {
+          "rank": 22,
           "name": "Bitch, Don’t Kill My Vibe",
           "artist": "Kendrick Lamar",
           "plays": 88,
@@ -4024,20 +4032,12 @@
           "cover": "https://i.scdn.co/image/ab67616d00001e0278de8b28de36a74afc0348b5"
         },
         {
-          "rank": 22,
+          "rank": 23,
           "name": "WHO? WHAT!",
           "artist": "Travis Scott",
           "plays": 88,
           "was": 22,
           "cover": "https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32"
-        },
-        {
-          "rank": 23,
-          "name": "With Them",
-          "artist": "Young Thug",
-          "plays": 87,
-          "was": 23,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02a875c3ec944b4f164ab5c350"
         },
         {
           "rank": 24,
@@ -4057,19 +4057,19 @@
         },
         {
           "rank": 26,
+          "name": "Digits",
+          "artist": "Young Thug",
+          "plays": 81,
+          "was": 27,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02a875c3ec944b4f164ab5c350"
+        },
+        {
+          "rank": 27,
           "name": "Life Is Good (feat. Drake)",
           "artist": "Future",
           "plays": 81,
           "was": 26,
           "cover": "https://i.scdn.co/image/ab67616d00001e028a01c7b77a34378a62f46402"
-        },
-        {
-          "rank": 27,
-          "name": "Digits",
-          "artist": "Young Thug",
-          "plays": 80,
-          "was": 27,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02a875c3ec944b4f164ab5c350"
         },
         {
           "rank": 28,
@@ -4121,6 +4121,14 @@
         },
         {
           "rank": 34,
+          "name": "HOTEL LOBBY (Unc & Phew) - A COLORS SHOW",
+          "artist": "Quavo",
+          "plays": 79,
+          "was": 37,
+          "cover": "https://i.scdn.co/image/ab67616d00001e0219e2462d9211bade93d05419"
+        },
+        {
+          "rank": 35,
           "name": "Trilla (feat. A$AP Nast & A$AP Twelvyy)",
           "artist": "A$AP Rocky",
           "plays": 78,
@@ -4128,7 +4136,7 @@
           "cover": "https://i.scdn.co/image/ab67616d00001e02c8ced8a4d6b6b61eb592f3dd"
         },
         {
-          "rank": 35,
+          "rank": 36,
           "name": "Jukebox Joints (feat. Joe Fox & Kanye West)",
           "artist": "A$AP Rocky",
           "plays": 78,
@@ -4136,20 +4144,12 @@
           "cover": "https://i.scdn.co/image/ab67616d00001e0249efdc44d0733042f8b99d57"
         },
         {
-          "rank": 36,
+          "rank": 37,
           "name": "L$D",
           "artist": "A$AP Rocky",
           "plays": 78,
           "was": 36,
           "cover": "https://i.scdn.co/image/ab67616d00001e0249efdc44d0733042f8b99d57"
-        },
-        {
-          "rank": 37,
-          "name": "HOTEL LOBBY (Unc & Phew) - A COLORS SHOW",
-          "artist": "Quavo",
-          "plays": 78,
-          "was": 37,
-          "cover": "https://i.scdn.co/image/ab67616d00001e0219e2462d9211bade93d05419"
         },
         {
           "rank": 38,
@@ -4371,6 +4371,14 @@
         },
         {
           "rank": 15,
+          "name": "Get Rich Or Die Tryin'",
+          "artist": "50 Cent",
+          "plays": 557,
+          "was": 17,
+          "cover": "https://i.scdn.co/image/ab67616d00001e02d843fabb75fef14010e30cae"
+        },
+        {
+          "rank": 16,
           "name": "The Blueprint",
           "artist": "JAŸ-Z",
           "plays": 545,
@@ -4378,20 +4386,12 @@
           "cover": "https://i.scdn.co/image/ab67616d00001e021b3f6f34954118500ed3e7a7"
         },
         {
-          "rank": 16,
+          "rank": 17,
           "name": "DAMN.",
           "artist": "Kendrick Lamar",
           "plays": 540,
           "was": 16,
           "cover": "https://i.scdn.co/image/ab67616d00001e028b52c6b9bc4e43d873869699"
-        },
-        {
-          "rank": 17,
-          "name": "Get Rich Or Die Tryin'",
-          "artist": "50 Cent",
-          "plays": 538,
-          "was": 17,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02d843fabb75fef14010e30cae"
         },
         {
           "rank": 18,
@@ -4445,7 +4445,7 @@
           "rank": 24,
           "name": "Slime Season 3",
           "artist": "Young Thug",
-          "plays": 438,
+          "plays": 440,
           "was": 24,
           "cover": "https://i.scdn.co/image/ab67616d00001e02a875c3ec944b4f164ab5c350"
         },
@@ -4502,7 +4502,7 @@
           "name": "Random Access Memories",
           "artist": "Daft Punk",
           "plays": 349,
-          "was": 32,
+          "was": 31,
           "cover": "https://i.scdn.co/image/ab67616d00001e029b9b36b0e22870b9f542d937"
         },
         {
@@ -4510,7 +4510,7 @@
           "name": "Donda",
           "artist": "Kanye West",
           "plays": 349,
-          "was": 31,
+          "was": 32,
           "cover": "https://i.scdn.co/image/ab67616d00001e02cad190f1a73c024e5a40dddd"
         },
         {
@@ -4582,7 +4582,7 @@
           "name": "Alfredo 2",
           "artist": "Freddie Gibbs",
           "plays": 312,
-          "was": 42,
+          "was": 41,
           "cover": "https://i.scdn.co/image/ab67616d00001e02e098f51a1a2ebb827dc6099a"
         },
         {
@@ -4590,7 +4590,7 @@
           "name": "Only Built For Infinity Links",
           "artist": "Quavo",
           "plays": 301,
-          "was": 41,
+          "was": 42,
           "cover": "https://i.scdn.co/image/ab67616d00001e02ffe5b62233340cb6d453fc2f"
         },
         {
@@ -4606,7 +4606,7 @@
           "name": "Off the Wall",
           "artist": "Michael Jackson",
           "plays": 292,
-          "was": 45,
+          "was": 44,
           "cover": "https://i.scdn.co/image/ab67616d00001e022b74bf21c7e4f56758610949"
         },
         {
@@ -4614,7 +4614,7 @@
           "name": "Heaven Or Hell",
           "artist": "Don Toliver",
           "plays": 291,
-          "was": 44,
+          "was": 45,
           "cover": "https://i.scdn.co/image/ab67616d00001e029d04d25e732c593fb94e7193"
         },
         {
