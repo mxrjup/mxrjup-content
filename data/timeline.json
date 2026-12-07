@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "title": "The Jackson 5 - Diana Ross Presents The Jackson 5",
+      "date": "2026-12-02",
+      "releaseDate": "1969-12-18",
+      "cover": "https://i.scdn.co/image/ab67616d0000b27316aaf05fe82237576a7d0e38",
+      "spotifyId": "51uoKRa8vT5SULrlF8s2t1"
+    },
+    {
+      "title": "Waka Flocka Flame - Flockaveli",
+      "date": "2026-12-02",
+      "releaseDate": "2010-10-01",
+      "cover": "https://i.scdn.co/image/fade577145599daff924bb7b28386a84f67bd1db",
+      "spotifyId": "6MQtWELG7aRX7CkAzQ6nLM"
+    },
+    {
       "title": "Earth, Wind & Fire - Raise!",
       "date": "2026-11-13",
       "releaseDate": "1981-11-14",
