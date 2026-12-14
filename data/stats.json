@@ -6,7 +6,7 @@
       "label": "4 Weeks",
       "from": "2026-11-16",
       "to": "2026-12-13",
-      "plays": 607,
+      "plays": 608,
       "previousPlays": 604,
       "artists": [
         {
@@ -263,101 +263,101 @@
         },
         {
           "rank": 37,
+          "name": "Edwyn Collins",
+          "plays": 1,
+          "new": true,
+          "image": "https://i.scdn.co/image/ab67616100005174fdbd9299d7899c86cb1e0a3a"
+        },
+        {
+          "rank": 38,
           "name": "Young Stoner Life",
           "plays": 1,
           "new": true,
           "image": "https://i.scdn.co/image/ab67616100005174426433c9b6997417d193516c"
         },
         {
-          "rank": 38,
+          "rank": 39,
           "name": "Offset",
           "plays": 1,
           "new": true,
           "image": "https://i.scdn.co/image/ab67616100005174d1ea65d265a0d01555ce82f4"
         },
         {
-          "rank": 39,
+          "rank": 40,
           "name": "Louis Armstrong",
           "plays": 1,
           "new": true,
           "image": "https://i.scdn.co/image/ab6772690000dd2253b6519baafe8f4d6135453e"
         },
         {
-          "rank": 40,
+          "rank": 41,
           "name": "sweve!",
           "plays": 1,
           "new": true,
           "image": "https://i.scdn.co/image/ab67616100005174be076553beaf44992fe5e41b"
         },
         {
-          "rank": 41,
+          "rank": 42,
           "name": "Internet Money",
           "plays": 1,
           "new": true,
           "image": "https://i.scdn.co/image/ab6761610000517430cc15d302e22803fcb5ad34"
         },
         {
-          "rank": 42,
+          "rank": 43,
           "name": "Immortal Technique",
           "plays": 1,
           "new": true,
           "image": "https://i.scdn.co/image/ab676161000051743ef26ad9da922d14fa7b1ff6"
         },
         {
-          "rank": 43,
+          "rank": 44,
           "name": "Jean Ferrat",
           "plays": 1,
           "new": true,
           "image": "https://i.scdn.co/image/ab67616100005174115370d6a6b848b0a6f769f2"
         },
         {
-          "rank": 44,
+          "rank": 45,
           "name": "Cordae",
           "plays": 1,
           "new": true,
           "image": "https://i.scdn.co/image/ab676161000051740d2d5c9f2eecc77e43275715"
         },
         {
-          "rank": 45,
+          "rank": 46,
           "name": "Rupert Holmes",
           "plays": 1,
           "new": true,
           "image": "https://i.scdn.co/image/508083629a80d450fb30581351b47e844a54031a"
         },
         {
-          "rank": 46,
+          "rank": 47,
           "name": "Pharrell Williams",
           "plays": 1,
           "was": 39,
           "image": "https://i.scdn.co/image/ab67616100005174f0789cd783c20985ec3deb4e"
         },
         {
-          "rank": 47,
+          "rank": 48,
           "name": "Don Toliver",
           "plays": 1,
           "was": 40,
           "image": "https://i.scdn.co/image/ab6761610000517495ef459a84c75fbdc20a070c"
         },
         {
-          "rank": 48,
+          "rank": 49,
           "name": "Drake",
           "plays": 1,
           "was": 41,
           "image": "https://i.scdn.co/image/ab676161000051744293385d324db8558179afd9"
         },
         {
-          "rank": 49,
+          "rank": 50,
           "name": "Bernard Herrmann",
           "plays": 1,
           "was": 42,
           "image": "https://i.scdn.co/image/2ddcaa965c9649b5f30a34437ea5c04c7b045568"
-        },
-        {
-          "rank": 50,
-          "name": "John Lennon",
-          "plays": 1,
-          "was": 43,
-          "image": "https://i.scdn.co/image/ab67616100005174e336079626f2a1be7456486c"
         }
       ],
       "tracks": [
@@ -1157,11 +1157,11 @@
         },
         {
           "rank": 50,
-          "name": "WUNNA",
-          "artist": "Gunna",
+          "name": "Gorgeous George",
+          "artist": "Edwyn Collins",
           "plays": 1,
           "new": true,
-          "cover": "https://i.scdn.co/image/ab67616d00001e02624e7087da8b43a231d8adcf"
+          "cover": "https://i.scdn.co/image/ab67616d00001e0251893e443844361a44675df4"
         }
       ],
       "genres": []
@@ -1171,7 +1171,7 @@
       "label": "6 Months",
       "from": "2026-06-15",
       "to": "2026-12-13",
-      "plays": 4753,
+      "plays": 4754,
       "previousPlays": 5203,
       "artists": [
         {
@@ -2336,7 +2336,7 @@
       "label": "1 Year",
       "from": "2025-12-15",
       "to": "2026-12-13",
-      "plays": 9956,
+      "plays": 9957,
       "previousPlays": 15602,
       "artists": [
         {
@@ -3501,7 +3501,7 @@
       "label": "All Time",
       "from": "2023-12-25",
       "to": "2026-12-13",
-      "plays": 41427,
+      "plays": 41428,
       "artists": [
         {
           "rank": 1,
