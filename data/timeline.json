@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "title": "Led Zeppelin - Led Zeppelin IV (Remaster)",
+      "date": "2026-12-19",
+      "releaseDate": "1971-11-08",
+      "cover": "https://i.scdn.co/image/ab67616d0000b2734509204d0860cc0cc67e83dc",
+      "spotifyId": "5EyIDBAqhnlkAHqvPRwdbX"
+    },
+    {
+      "title": "Kodak Black - Painting Pictures",
+      "date": "2026-12-18",
+      "releaseDate": "2017-03-31",
+      "cover": "https://i.scdn.co/image/ab67616d0000b2731541a676423805fc68ff3e66",
+      "spotifyId": "5mG8oNkNKM2my7t9ywra96"
+    },
+    {
       "title": "The Jackson 5 - Diana Ross Presents The Jackson 5",
       "date": "2026-12-02",
       "releaseDate": "1969-12-18",
